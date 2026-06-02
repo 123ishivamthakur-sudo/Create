@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sehat Saath — Poora Parivar, Ek Hi Jagah</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0d7a6f; --teal-dark:#085249; --teal-light:#d6efe9;
+  --coral:#ff6b5b; --coral-dark:#e8503f; --coral-soft:#ffe4df;
+  --cream:#fdf8f3; --ink:#172a2f; --ink-soft:#4a5c60;
+  --gold:#f2b705; --white:#ffffff; --line:#e6ded4;
+  --green:#1a7a40; --green-soft:#d6f5e0;
+  --shadow:0 10px 40px -12px rgba(13,122,111,.25);
+  --shadow-lg:0 24px 60px -20px rgba(13,122,111,.35);
+  --r:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit','Noto Sans Devanagari','Noto Sans Gurmukhi',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Fraunces',serif;line-height:1.1;font-weight:600}
+[lang-active="hi"] h1,[lang-active="hi"] h2,[lang-active="hi"] h3,[lang-active="hi"] h4{font-family:'Noto Sans Devanagari','Fraunces',serif}
+[lang-active="pa"] h1,[lang-active="pa"] h2,[lang-active="pa"] h3,[lang-active="pa"] h4{font-family:'Noto Sans Gurmukhi','Fraunces',serif}
+a{text-decoration:none;color:inherit}
+img,svg{display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;font-family:inherit;font-weight:600;font-size:15px;padding:13px 26px;border-radius:100px;transition:.25s;white-space:nowrap}
+.btn-primary{background:var(--coral);color:#fff;box-shadow:0 8px 24px -6px rgba(255,107,91,.5)}
+.btn-primary:hover{background:var(--coral-dark);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--teal-dark);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--teal);background:var(--teal-light)}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-teal:hover{background:var(--teal-dark);transform:translateY(-2px)}
+.btn-sm{padding:9px 18px;font-size:14px}
+.tag{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:var(--teal);background:var(--teal-light);padding:6px 14px;border-radius:100px}
+
+/* LANGUAGE SWITCHER */
+.lang-switch{display:flex;align-items:center;gap:2px;background:var(--cream);border:1px solid var(--line);border-radius:100px;padding:3px;position:relative}
+.lang-switch button{border:none;background:none;cursor:pointer;font-family:inherit;font-size:13px;font-weight:600;color:var(--ink-soft);padding:7px 13px;border-radius:100px;transition:.2s;white-space:nowrap}
+.lang-switch button.on{background:var(--teal);color:#fff}
+.lang-dd{display:flex;align-items:center;gap:6px;background:var(--cream);border:1.5px solid var(--line);border-radius:100px;padding:4px 10px 4px 12px;transition:.2s}
+.lang-dd:focus-within{border-color:var(--teal)}
+.lang-dd-globe{font-size:15px}
+.lang-dd select{border:none;background:none;font-family:inherit;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer;padding:5px 4px;outline:none}
+.lang-globe{font-size:14px;padding-left:8px;color:var(--ink-soft)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 0;transition:.3s;background:transparent}
+nav.scrolled{background:rgba(253,248,243,.85);backdrop-filter:blur(14px);box-shadow:0 4px 30px -12px rgba(0,0,0,.12);padding:11px 0}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Fraunces';font-weight:700;font-size:22px;color:var(--teal-dark)}
+.logo-mark{width:40px;height:40px;flex-shrink:0}
+.nav-links{display:flex;gap:24px;align-items:center}
+.nav-links a{font-size:15px;font-weight:500;color:var(--ink-soft);transition:.2s;cursor:pointer}
+.nav-links a:hover{color:var(--teal)}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:8px}
+.burger span{width:24px;height:2.5px;background:var(--ink);border-radius:2px;transition:.3s}
+
+/* HERO */
+header{position:relative;padding:150px 0 90px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5;z-index:0}
+.blob1{width:420px;height:420px;background:var(--teal-light);top:-80px;right:-100px}
+.blob2{width:380px;height:380px;background:var(--coral-soft);bottom:-120px;left:-120px}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(38px,5.5vw,64px);font-weight:600;margin:18px 0 20px}
+.hero h1 .em{font-style:italic;color:var(--coral)}
+.hero p.lead{font-size:19px;color:var(--ink-soft);max-width:480px;margin-bottom:28px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-trust{display:flex;gap:24px;margin-top:34px;flex-wrap:wrap}
+.hero-trust div{display:flex;flex-direction:column}
+.hero-trust b{font-family:'Fraunces';font-size:26px;color:var(--teal-dark)}
+.hero-trust span{font-size:13px;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hcard{background:#fff;border-radius:24px;padding:24px;box-shadow:var(--shadow-lg);position:relative;z-index:2}
+.hcard-top{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.hcard-av{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--coral));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-family:'Fraunces';font-size:18px}
+.hcard-top b{font-size:16px}.hcard-top small{color:var(--ink-soft);font-size:13px}
+.pill-row{display:flex;flex-direction:column;gap:11px}
+.pill{display:flex;align-items:center;gap:12px;background:var(--cream);border-radius:14px;padding:13px 15px;font-size:14px;font-weight:500}
+.pill .dot{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.pill small{display:block;color:var(--ink-soft);font-weight:400;font-size:12px}
+.float-badge{position:absolute;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;z-index:3}
+.fb1{top:-22px;left:-26px}
+.fb2{bottom:30px;right:-30px}
+
+section{padding:80px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 50px}
+.sec-head h2{font-size:clamp(30px,4vw,46px);margin:14px 0 12px}
+.sec-head p{color:var(--ink-soft);font-size:17px}
+
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.feat{background:#fff;border-radius:var(--r);padding:30px;border:1px solid var(--line);transition:.3s;position:relative;overflow:hidden}
+.feat:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+.feat-ic{width:58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;font-size:26px}
+.feat h3{font-size:22px;margin-bottom:10px}
+.feat p{color:var(--ink-soft);font-size:15px}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{text-align:center}
+.step-n{width:60px;height:60px;margin:0 auto 16px;border-radius:50%;background:var(--teal);color:#fff;font-family:'Fraunces';font-size:24px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step h4{font-size:18px;margin-bottom:6px}
+.step p{font-size:14px;color:var(--ink-soft)}
+
+.services{background:var(--teal-dark);color:#fff;border-radius:32px;padding:56px 44px;position:relative;overflow:hidden}
+.services .sec-head h2{color:#fff}
+.services .sec-head p{color:#bfe0da}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:22px;transition:.3s;cursor:pointer}
+.svc:hover{background:rgba(255,255,255,.15);transform:translateY(-4px)}
+.svc-ic{font-size:30px;margin-bottom:12px}
+.svc h4{font-size:17px;color:#fff;margin-bottom:6px}
+.svc p{font-size:13px;color:#bfe0da;margin-bottom:10px}
+.svc .price{font-family:'Fraunces';font-size:20px;font-weight:600;color:var(--gold)}
+
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.plan{background:#fff;border:1.5px solid var(--line);border-radius:var(--r);padding:32px;display:flex;flex-direction:column;transition:.3s}
+.plan:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.plan.pop{border-color:var(--coral);box-shadow:var(--shadow);position:relative}
+.plan.pop::before{content:attr(data-badge);position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--coral);color:#fff;font-size:11px;font-weight:700;letter-spacing:1px;padding:5px 16px;border-radius:100px}
+.plan h3{font-size:21px;margin-bottom:6px}
+.plan .amt{font-family:'Fraunces';font-size:42px;font-weight:700;color:var(--teal-dark);margin:8px 0}
+.plan .amt span{font-size:16px;color:var(--ink-soft);font-family:'Outfit';font-weight:400}
+.plan ul{list-style:none;margin:18px 0 24px;flex:1}
+.plan li{padding:7px 0;font-size:14px;color:var(--ink-soft);display:flex;gap:9px;align-items:flex-start}
+.plan li::before{content:'✓';color:var(--teal);font-weight:700;flex-shrink:0}
+
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi{background:#fff;border-radius:var(--r);padding:28px;border:1px solid var(--line)}
+.stars{color:var(--gold);font-size:16px;margin-bottom:12px;letter-spacing:2px}
+.testi p{font-size:15px;color:var(--ink-soft);font-style:italic;margin-bottom:18px}
+.testi-who{display:flex;align-items:center;gap:12px}
+.testi-av{width:42px;height:42px;border-radius:50%;background:var(--teal-light);color:var(--teal-dark);display:flex;align-items:center;justify-content:center;font-weight:700;font-family:'Fraunces'}
+.testi-who b{font-size:15px}.testi-who small{color:var(--ink-soft)}
+
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
+.faq-q{padding:20px 24px;font-weight:600;font-size:16px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq-q span.plus{font-size:24px;color:var(--teal);transition:.3s;flex-shrink:0}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 24px}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:20px}
+.faq-a p{color:var(--ink-soft);font-size:15px}
+
+.cta-band{background:linear-gradient(120deg,var(--coral),var(--coral-dark));border-radius:32px;padding:56px;text-align:center;color:#fff}
+.cta-band h2{font-size:clamp(28px,4vw,42px);color:#fff;margin-bottom:14px}
+.cta-band p{color:#ffe4df;font-size:17px;margin-bottom:26px}
+.cta-band .btn-primary{background:#fff;color:var(--coral-dark)}
+.cta-band .btn-primary:hover{background:var(--ink);color:#fff}
+
+footer{background:var(--ink);color:#b9c4c6;padding:60px 0 28px;margin-top:60px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}
+.foot-grid .logo{color:#fff;margin-bottom:14px}
+.foot-grid p{font-size:14px;max-width:280px}
+.foot-col h5{color:#fff;font-size:15px;margin-bottom:14px;font-family:'Outfit';font-weight:600}
+.foot-col a{display:block;font-size:14px;padding:5px 0;transition:.2s;cursor:pointer}
+.foot-col a:hover{color:var(--coral)}
+.foot-bot{border-top:1px solid #2a3d41;padding-top:22px;text-align:center;font-size:13px}
+
+/* MODAL */
+.overlay{position:fixed;inset:0;background:rgba(23,42,47,.55);backdrop-filter:blur(4px);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
+.overlay.show{display:flex}
+.modal{background:#fff;border-radius:24px;width:100%;max-width:440px;padding:34px;box-shadow:var(--shadow-lg);position:relative;animation:pop .3s;max-height:90vh;overflow-y:auto}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:26px;margin-bottom:6px}
+.modal .sub{color:var(--ink-soft);font-size:14px;margin-bottom:22px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13px;font-weight:600;margin-bottom:6px;color:var(--ink)}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:15px;transition:.2s;background:var(--cream)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal);background:#fff}
+.modal .btn{width:100%;justify-content:center;margin-top:6px}
+.close-x{position:absolute;top:18px;right:18px;width:34px;height:34px;border:none;background:var(--cream);border-radius:50%;cursor:pointer;font-size:18px;color:var(--ink-soft);display:flex;align-items:center;justify-content:center;transition:.2s}
+.close-x:hover{background:var(--coral-soft);color:var(--coral-dark)}
+.switch-line{text-align:center;font-size:14px;color:var(--ink-soft);margin-top:16px}
+.switch-line a{color:var(--teal);font-weight:600;cursor:pointer}
+
+/* APP */
+.app{display:none;min-height:100vh;background:var(--cream)}
+.app.show{display:block}
+.app-nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+.app-nav-in{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:14px}
+.app-tabs{display:flex;gap:6px;background:var(--cream);padding:6px;border-radius:14px;overflow-x:auto}
+.app-tab{padding:9px 16px;border-radius:10px;font-size:14px;font-weight:600;color:var(--ink-soft);cursor:pointer;border:none;background:none;white-space:nowrap;transition:.2s;font-family:inherit}
+.app-tab.active{background:var(--teal);color:#fff}
+.app-right{display:flex;align-items:center;gap:10px}
+.app-body{padding:32px 0 60px}
+.app-greet{margin-bottom:26px;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px}
+.app-greet h2{font-size:30px}
+.app-greet p{color:var(--ink-soft)}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:30px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;position:relative;overflow:hidden}
+.stat::after{content:'';position:absolute;right:-10px;top:-10px;width:60px;height:60px;border-radius:50%;background:var(--teal-light);opacity:.4}
+.stat b{font-family:'Fraunces';font-size:30px;color:var(--teal-dark);display:block;position:relative}
+.stat span{font-size:13px;color:var(--ink-soft);position:relative}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;margin-bottom:22px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;flex-wrap:wrap;gap:12px}
+.panel-head h3{font-size:20px}
+.tab-pane{display:none}.tab-pane.active{display:block}
+.item-list{display:flex;flex-direction:column;gap:12px}
+.litem{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--cream);border-radius:14px;border:1px solid var(--line);transition:.2s}
+.litem:hover{border-color:var(--teal-light);box-shadow:0 4px 16px -8px rgba(13,122,111,.2)}
+.litem .ic{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;background:var(--teal-light)}
+.litem .info{flex:1;min-width:0}
+.litem .info b{font-size:15px;display:block}
+.litem .info small{color:var(--ink-soft);font-size:13px}
+.litem .act{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+#familyList .litem{flex-wrap:wrap}
+#familyList .litem .info{flex:1 1 auto}
+#familyList .litem .act{flex:1 1 100%;justify-content:flex-start;margin-top:4px;padding-left:58px}
+@media(max-width:760px){ #familyList .litem .act{padding-left:54px} }
+.mini-btn{border:none;background:var(--teal-light);color:var(--teal-dark);padding:8px 13px;border-radius:9px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s;display:inline-flex;align-items:center;gap:5px}
+.mini-btn:hover{background:var(--teal);color:#fff}
+.mini-btn.danger{background:var(--coral-soft);color:var(--coral-dark)}
+.mini-btn.danger:hover{background:var(--coral);color:#fff}
+.mini-btn.done{background:var(--green-soft);color:var(--green)}
+.mini-btn.done:hover{background:var(--green);color:#fff}
+.badge-due{background:var(--coral);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:100px}
+.badge-ok{background:var(--green-soft);color:var(--green);font-size:11px;font-weight:700;padding:4px 10px;border-radius:100px}
+.empty{text-align:center;color:var(--ink-soft);padding:34px;font-size:14px}
+.empty .big{font-size:38px;display:block;margin-bottom:10px;opacity:.6}
+.form-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.inline-form{background:var(--cream);border:1px dashed var(--line);border-radius:14px;padding:18px;margin-bottom:18px;display:none}
+.inline-form.show{display:block}
+.inline-form label.fl{font-size:12px;font-weight:600;color:var(--ink-soft);display:block;margin-bottom:5px}
+.inline-form input,.inline-form select,.inline-form textarea{padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:14px;background:#fff;width:100%}
+.inline-form input:focus,.inline-form select:focus,.inline-form textarea:focus{outline:none;border-color:var(--teal)}
+.filebox{border:1.5px dashed var(--line);border-radius:10px;padding:14px;text-align:center;cursor:pointer;background:#fff;transition:.2s;font-size:13px;color:var(--ink-soft)}
+.filebox:hover{border-color:var(--teal);color:var(--teal)}
+.filebox.has{border-color:var(--teal);color:var(--teal);background:var(--teal-light)}
+
+/* RECORDS PRO */
+.rec-toolbar{display:flex;gap:12px;margin-bottom:18px;flex-wrap:wrap;align-items:center}
+.search-box{flex:1;min-width:200px;position:relative}
+.search-box input{width:100%;padding:11px 14px 11px 40px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:14px;background:#fff}
+.search-box input:focus{outline:none;border-color:var(--teal)}
+.search-box .si{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--ink-soft)}
+.chip{padding:8px 15px;border-radius:100px;border:1.5px solid var(--line);background:#fff;font-size:13px;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;white-space:nowrap}
+.chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.rec-card{display:flex;gap:14px;padding:16px;background:var(--cream);border:1px solid var(--line);border-radius:14px;transition:.2s}
+.rec-card:hover{box-shadow:var(--shadow);border-color:transparent}
+.rec-thumb{width:54px;height:54px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:24px;background:#fff;border:1px solid var(--line)}
+.rec-main{flex:1;min-width:0}
+.rec-main .rt{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rec-main b{font-size:15px}
+.rec-type{font-size:11px;font-weight:700;padding:3px 9px;border-radius:100px;background:var(--teal-light);color:var(--teal-dark)}
+.rec-main .rm{color:var(--ink-soft);font-size:13px;margin-top:3px}
+.rec-note{font-size:13px;color:var(--ink);margin-top:6px;background:#fff;padding:8px 11px;border-radius:9px;border:1px solid var(--line)}
+.rec-file{display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:12px;color:var(--teal);font-weight:600;cursor:pointer}
+
+/* SETTINGS / VOICE */
+.set-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.set-card{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:18px}
+.set-card h4{font-size:16px;margin-bottom:6px}
+.set-card p{font-size:13px;color:var(--ink-soft);margin-bottom:12px}
+.toggle{position:relative;width:48px;height:27px;flex-shrink:0}
+.toggle input{display:none}
+.toggle .tg{position:absolute;inset:0;background:var(--line);border-radius:100px;cursor:pointer;transition:.25s}
+.toggle .tg::before{content:'';position:absolute;width:21px;height:21px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.25s}
+.toggle input:checked + .tg{background:var(--teal)}
+.toggle input:checked + .tg::before{transform:translateX(21px)}
+.row-between{display:flex;align-items:center;justify-content:space-between;gap:12px}
+
+/* TOAST */
+.toast-wrap{position:fixed;bottom:24px;right:24px;z-index:500;display:flex;flex-direction:column;gap:10px}
+.toast{background:var(--ink);color:#fff;padding:14px 20px;border-radius:12px;font-size:14px;font-weight:500;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:10px;animation:slideIn .3s;max-width:340px}
+.toast.ok{background:var(--teal)}
+.toast.warn{background:var(--coral)}
+@keyframes slideIn{from{transform:translateX(120%);opacity:0}to{transform:translateX(0);opacity:1}}
+
+/* ALARM MODAL */
+.alarm-overlay{position:fixed;inset:0;background:rgba(232,80,63,.25);backdrop-filter:blur(6px);z-index:600;display:none;align-items:center;justify-content:center;padding:20px}
+.alarm-overlay.show{display:flex;animation:fadeIn .3s}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.alarm-card{background:#fff;border-radius:26px;max-width:380px;width:100%;padding:36px;text-align:center;box-shadow:var(--shadow-lg);animation:pop .4s}
+.alarm-ring{width:90px;height:90px;margin:0 auto 18px;border-radius:50%;background:var(--coral-soft);display:flex;align-items:center;justify-content:center;font-size:42px;animation:shake 1s infinite}
+@keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-12deg)}40%{transform:rotate(12deg)}60%{transform:rotate(-8deg)}80%{transform:rotate(8deg)}}
+.alarm-card h3{font-size:26px;margin-bottom:6px;color:var(--coral-dark)}
+.alarm-card .am{font-size:17px;color:var(--ink);margin-bottom:4px;font-weight:600}
+.alarm-card .as{font-size:14px;color:var(--ink-soft);margin-bottom:14px}
+.alarm-card .alarm-note{font-size:13px;color:var(--coral-dark);background:var(--coral-soft);padding:9px 12px;border-radius:10px;margin-bottom:20px;line-height:1.4}
+.alarm-card .btn{width:100%;justify-content:center;margin-bottom:10px}
+
+/* EMERGENCY HEALTH CARD */
+.form-divider{display:flex;align-items:center;gap:10px;margin:6px 0 14px;font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--teal)}
+.form-divider::before,.form-divider::after{content:'';flex:1;height:1px;background:var(--line)}
+.blood-badge{display:inline-block;font-size:11px;font-weight:700;color:var(--coral-dark);background:var(--coral-soft);padding:2px 8px;border-radius:100px;vertical-align:middle}
+.mini-btn.card-btn{background:var(--gold);color:#5a4500}
+.mini-btn.card-btn:hover{background:#d99f04;color:#fff}
+.hcard-overlay{background:rgba(8,82,73,.4)}
+.hcard-modal{background:#fff;border-radius:24px;max-width:400px;width:100%;overflow:hidden;box-shadow:var(--shadow-lg);animation:pop .4s}
+.hcard-top-bar{background:linear-gradient(135deg,var(--coral),var(--coral-dark));color:#fff;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.hcard-brand{font-family:'Fraunces';font-weight:700;font-size:17px}
+.hcard-x{background:rgba(255,255,255,.25);border:none;color:#fff;width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:14px}
+.hcard-body{padding:20px}
+.hcard-person{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.hcard-avatar{width:54px;height:54px;border-radius:14px;background:var(--teal-light);display:flex;align-items:center;justify-content:center;font-size:28px}
+.hcard-person h3{font-size:21px}
+.hcard-rel{font-size:13px;color:var(--ink-soft)}
+.hcard-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.hcard-cell{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.hcard-cell label{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;color:var(--ink-soft);margin-bottom:3px}
+.hcard-cell b{font-size:15px;color:var(--ink);word-break:break-word}
+.hcard-cell.big-blood{background:var(--coral-soft);border-color:transparent}
+.hcard-cell.big-blood b{font-size:22px;color:var(--coral-dark);font-family:'Fraunces'}
+.hcard-meds-wrap{margin-bottom:16px}
+.hcard-meds-wrap>label{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;color:var(--ink-soft);margin-bottom:7px}
+.hc-med{font-size:14px;padding:7px 11px;background:var(--teal-light);border-radius:9px;margin-bottom:6px;color:var(--teal-dark);font-weight:600}
+.hc-med span{font-weight:400;color:var(--ink-soft);font-size:12px}
+.hc-med.dim{background:var(--cream);color:var(--ink-soft);font-weight:400}
+.hcard-foot{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:12px}
+.hcard-actions{display:flex;gap:10px;padding:0 20px 20px}
+.hcard-actions .btn{flex:1;justify-content:center}
+
+.reveal{opacity:0;transform:translateY(28px);transition:.7s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== shared new components ===== */
+.home-hero{position:relative;border-radius:22px;overflow:hidden;padding:30px 30px;margin-bottom:16px;background:linear-gradient(135deg,var(--teal),var(--teal-dark));color:#fff}
+.home-hero-bg{position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,rgba(255,107,91,.35),transparent 45%),radial-gradient(circle at 10% 90%,rgba(242,183,5,.25),transparent 40%)}
+.home-hero-in{position:relative;z-index:1}
+.home-hero .hh-date{font-size:13px;font-weight:600;opacity:.85;text-transform:capitalize}
+.home-hero h2{color:#fff;font-size:30px;margin:4px 0 4px}
+.home-hero p{color:#cdeae5;font-size:15px;max-width:520px}
+.hh-actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.hh-ghost{background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(4px)}
+.hh-ghost:hover{background:rgba(255,255,255,.28)}
+.trust-strip{display:flex;gap:10px;margin-bottom:22px;flex-wrap:wrap}
+.ts-item{display:flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:100px;padding:8px 15px;font-size:13px;font-weight:600;color:var(--teal-dark)}
+.ts-item span:first-child{font-size:15px}
+.stat{cursor:pointer}
+.stat:hover{box-shadow:var(--shadow);border-color:transparent;transform:translateY(-2px)}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap}
+.seg{display:inline-flex;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:4px;gap:4px;width:100%}
+.seg button{flex:1;border:none;background:none;cursor:pointer;font-family:inherit;font-size:14px;font-weight:600;color:var(--ink-soft);padding:10px 8px;border-radius:9px;transition:.2s}
+.seg button.on{background:var(--teal);color:#fff}
+.btn-text{background:none;border:none;color:var(--ink-soft);font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:8px;width:100%;text-decoration:underline;text-underline-offset:3px}
+.btn-text:hover{color:var(--coral-dark)}
+.mob-bottom-nav{display:none}
+
+@media(max-width:920px){
+  .hero{grid-template-columns:1fr;gap:40px}
+  .feat-grid,.svc-grid,.testi-grid,.price-grid,.set-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,1fr);gap:30px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+  .nav-cta .btn-ghost{display:none}
+  .burger{display:flex}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .services{padding:40px 24px}
+  .app-greet{align-items:flex-start}
+}
+
+/* ===== APP = MOBILE-FIRST NATIVE FEEL (<=760px) ===== */
+@media(max-width:760px){
+  .app-tabs{display:none}                 /* hide top tab strip */
+  .mob-only-logout{display:inline-flex !important}
+  .app-nav-in{padding:10px 0}
+  .app-nav .logo{font-size:19px}
+  .app-nav .logo-mark{width:34px;height:34px}
+  .app-right .btn-ghost{display:none}     /* logout moves into Voice/menu area */
+  .app-body{padding:18px 0 96px}          /* room for bottom nav */
+  .app-greet h2{font-size:24px}
+  .home-hero{padding:24px 20px;border-radius:18px}
+  .home-hero h2{font-size:23px}
+  .home-hero p{font-size:14px}
+  .hh-actions .btn{flex:1;justify-content:center}
+  .trust-strip{gap:8px;margin-bottom:18px}
+  .ts-item{font-size:12px;padding:7px 12px}
+  .panel{padding:18px;border-radius:18px;margin-bottom:16px}
+  .panel-head h3{font-size:18px}
+  .stat-row{gap:10px;margin-bottom:20px}
+  .stat{padding:16px 14px;border-radius:14px}
+  .stat b{font-size:26px}
+
+  /* full-width, big tap targets */
+  .litem{padding:14px;gap:12px}
+  .litem .ic{width:42px;height:42px;font-size:18px}
+  .mini-btn{padding:10px 12px;font-size:13px}
+  .btn-sm{padding:12px 18px;font-size:14px}
+  .form-actions .btn{flex:1;justify-content:center}
+  .inline-form input,.inline-form select,.inline-form textarea{font-size:16px;padding:13px} /* 16px stops iOS zoom */
+  .field input{font-size:16px}
+
+  /* bottom navigation bar — the app feel */
+  .mob-bottom-nav{display:flex;position:fixed;top:auto;left:0;right:0;bottom:0;z-index:80;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:7px 6px calc(7px + env(safe-area-inset-bottom));justify-content:space-around;box-shadow:0 -6px 24px -10px rgba(0,0,0,.12)}
+  .mob-tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:none;cursor:pointer;font-family:inherit;color:var(--ink-soft);padding:6px 2px;border-radius:12px;transition:.2s}
+  .mob-tab .mi{font-size:21px;line-height:1}
+  .mob-tab small{font-size:10.5px;font-weight:600}
+  .mob-tab.active{color:var(--teal)}
+  .mob-tab.active .mi{transform:translateY(-1px)}
+}
+
+@media(max-width:560px){
+  .foot-grid,.steps{grid-template-columns:1fr}
+  .hero-trust{gap:16px}
+  section{padding:56px 0}
+  .nav-cta .lang-switch{display:none}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .alarm-card{padding:28px 22px}
+  .alarm-card h3{font-size:22px}
+}
+.mobile-menu{display:none;position:fixed;top:0;right:0;bottom:0;width:78%;max-width:310px;background:#fff;z-index:150;padding:84px 28px;box-shadow:-10px 0 40px rgba(0,0,0,.15);transform:translateX(100%);transition:.3s;overflow-y:auto}
+.mobile-menu.open{transform:translateX(0)}
+.mobile-menu a{display:block;padding:14px 0;font-size:17px;font-weight:500;border-bottom:1px solid var(--line);cursor:pointer}
+.mobile-menu .btn{width:100%;justify-content:center;margin-top:20px}
+.mobile-menu .lang-switch{margin-top:20px;justify-content:center}
+</style>
+</head>
+<body lang-active="hi">
+
+<!-- ============ LANDING ============ -->
+<div id="site">
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" onclick="scrollTop()" style="cursor:pointer">
+      <svg class="logo-mark" viewBox="0 0 48 48" fill="none">
+        <rect width="48" height="48" rx="13" fill="#0d7a6f"/>
+        <path d="M24 36c-6-4.5-10-8.5-10-13.2 0-3.2 2.4-5.8 5.5-5.8 1.9 0 3.6 1 4.5 2.5.9-1.5 2.6-2.5 4.5-2.5 3.1 0 5.5 2.6 5.5 5.8C34 27.5 30 31.5 24 36Z" fill="#ff6b5b"/>
+        <path d="M11 24h5l2-4 3 7 2.5-5 1.5 2h12" stroke="#fdf8f3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Sehat Saath
+    </a>
+    <div class="nav-links">
+      <a onclick="goto('features')" data-i="nav_features"></a>
+      <a onclick="goto('how')" data-i="nav_how"></a>
+      <a onclick="goto('services')" data-i="nav_services"></a>
+      <a onclick="goto('pricing')" data-i="nav_pricing"></a>
+      <a onclick="goto('faq')">FAQ</a>
+    </div>
+    <div class="nav-cta">
+      <div class="lang-switch" id="langSwitch">
+        <span class="lang-globe">🌐</span>
+        <button data-lang="en" onclick="setLang('en')">EN</button>
+        <button data-lang="hi" onclick="setLang('hi')">हिं</button>
+        <button data-lang="pa" onclick="setLang('pa')">ਪੰ</button>
+        <button data-lang="hg" onclick="setLang('hg')">HG</button>
+      </div>
+      <button class="btn btn-ghost btn-sm" onclick="openAuth('login')" data-i="nav_login"></button>
+      <button class="btn btn-primary btn-sm" onclick="openAuth('signup')" data-i="nav_signup"></button>
+      <button class="burger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a onclick="goto('features');toggleMenu()" data-i="nav_features"></a>
+  <a onclick="goto('how');toggleMenu()" data-i="nav_how"></a>
+  <a onclick="goto('services');toggleMenu()" data-i="nav_services"></a>
+  <a onclick="goto('pricing');toggleMenu()" data-i="nav_pricing"></a>
+  <a onclick="goto('faq');toggleMenu()">FAQ</a>
+  <button class="btn btn-primary" onclick="toggleMenu();openAuth('signup')" data-i="nav_signup"></button>
+  <div class="lang-switch">
+    <span class="lang-globe">🌐</span>
+    <button data-lang="en" onclick="setLang('en')">EN</button>
+    <button data-lang="hi" onclick="setLang('hi')">हिं</button>
+    <button data-lang="pa" onclick="setLang('pa')">ਪੰ</button>
+    <button data-lang="hg" onclick="setLang('hg')">HG</button>
+  </div>
+</div>
+
+<header>
+  <div class="blob blob1"></div><div class="blob blob2"></div>
+  <div class="wrap hero">
+    <div class="reveal">
+      <span class="tag" data-i="hero_tag"></span>
+      <h1 data-i="hero_title"></h1>
+      <p class="lead" data-i="hero_lead"></p>
+      <div class="hero-cta">
+        <button class="btn btn-primary" onclick="openAuth('signup')" data-i="hero_cta1"></button>
+        <button class="btn btn-ghost" onclick="goto('how')" data-i="hero_cta2"></button>
+      </div>
+      <div class="hero-trust">
+        <div><b>12,000+</b><span data-i="trust1"></span></div>
+        <div><b>4.8★</b><span data-i="trust2"></span></div>
+        <div><b>50+</b><span data-i="trust3"></span></div>
+      </div>
+    </div>
+    <div class="reveal hero-visual">
+      <div class="float-badge fb1">💊 <span data-i="hero_badge1"></span></div>
+      <div class="float-badge fb2">✅ <span data-i="hero_badge2"></span></div>
+      <div class="hcard">
+        <div class="hcard-top"><div class="hcard-av">RS</div><div><b>Ramesh Sharma</b><br><small data-i="hero_card_rel"></small></div></div>
+        <div class="pill-row">
+          <div class="pill"><span class="dot" style="background:var(--teal-light)">🩺</span><div data-i="hero_p1"></div></div>
+          <div class="pill"><span class="dot" style="background:var(--coral-soft)">💊</span><div data-i="hero_p2"></div></div>
+          <div class="pill"><span class="dot" style="background:#fff3cc">📋</span><div data-i="hero_p3"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag" data-i="feat_tag"></span><h2 data-i="feat_title"></h2><p data-i="feat_sub"></p></div>
+    <div class="feat-grid">
+      <div class="feat reveal"><div class="feat-ic" style="background:var(--teal-light)">📁</div><h3 data-i="f1_t"></h3><p data-i="f1_d"></p></div>
+      <div class="feat reveal"><div class="feat-ic" style="background:var(--coral-soft)">🔔</div><h3 data-i="f2_t"></h3><p data-i="f2_d"></p></div>
+      <div class="feat reveal"><div class="feat-ic" style="background:#fff3cc">🏠</div><h3 data-i="f3_t"></h3><p data-i="f3_d"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="background:var(--white)">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag" data-i="how_tag"></span><h2 data-i="how_title"></h2></div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-n">1</div><h4 data-i="s1_t"></h4><p data-i="s1_d"></p></div>
+      <div class="step reveal"><div class="step-n">2</div><h4 data-i="s2_t"></h4><p data-i="s2_d"></p></div>
+      <div class="step reveal"><div class="step-n">3</div><h4 data-i="s3_t"></h4><p data-i="s3_d"></p></div>
+      <div class="step reveal"><div class="step-n">4</div><h4 data-i="s4_t"></h4><p data-i="s4_d"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="services reveal">
+      <div class="sec-head"><span class="tag" style="background:rgba(255,255,255,.15);color:#fff" data-i="svc_tag"></span><h2 data-i="svc_title"></h2><p data-i="svc_sub"></p></div>
+      <div class="svc-grid">
+        <div class="svc" onclick="openAuth('signup')"><div class="svc-ic">👩‍⚕️</div><h4 data-i="svc1_t"></h4><p data-i="svc1_d"></p><div class="price">₹499<span style="font-size:13px;color:#bfe0da" data-i="per_visit"></span></div></div>
+        <div class="svc" onclick="openAuth('signup')"><div class="svc-ic">🦵</div><h4 data-i="svc2_t"></h4><p data-i="svc2_d"></p><div class="price">₹599<span style="font-size:13px;color:#bfe0da" data-i="per_sess"></span></div></div>
+        <div class="svc" onclick="openAuth('signup')"><div class="svc-ic">👵</div><h4 data-i="svc3_t"></h4><p data-i="svc3_d"></p><div class="price">₹799<span style="font-size:13px;color:#bfe0da" data-i="per_day"></span></div></div>
+        <div class="svc" onclick="openAuth('signup')"><div class="svc-ic">🧪</div><h4 data-i="svc4_t"></h4><p data-i="svc4_d"></p><div class="price">₹199<span style="font-size:13px;color:#bfe0da">+</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" style="background:var(--white)">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag" data-i="price_tag"></span><h2 data-i="price_title"></h2><p data-i="price_sub"></p></div>
+    <div class="price-grid">
+      <div class="plan reveal"><h3>Free</h3><div class="amt">₹0<span data-i="forever"></span></div><ul><li data-i="pl1_1"></li><li data-i="pl1_2"></li><li data-i="pl1_3"></li><li data-i="pl1_4"></li></ul><button class="btn btn-ghost" onclick="openAuth('signup')" data-i="get_started"></button></div>
+      <div class="plan pop reveal" data-badge="POPULAR"><h3>Family Plus</h3><div class="amt">₹149<span data-i="per_mo"></span></div><ul><li data-i="pl2_1"></li><li data-i="pl2_2"></li><li data-i="pl2_3"></li><li data-i="pl2_4"></li><li data-i="pl2_5"></li></ul><button class="btn btn-primary" onclick="openAuth('signup')" data-i="choose_plus"></button></div>
+      <div class="plan reveal"><h3>Care Pro</h3><div class="amt">₹399<span data-i="per_mo"></span></div><ul><li data-i="pl3_1"></li><li data-i="pl3_2"></li><li data-i="pl3_3"></li><li data-i="pl3_4"></li></ul><button class="btn btn-ghost" onclick="openAuth('signup')" data-i="choose_pro"></button></div>
+    </div>
+  </div>
+</section>
+
+<section id="testi">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag" data-i="testi_tag"></span><h2 data-i="testi_title"></h2></div>
+    <div class="testi-grid">
+      <div class="testi reveal"><div class="stars">★★★★★</div><p data-i="t1"></p><div class="testi-who"><div class="testi-av">PK</div><div><b>Priya Kumari</b><br><small>Patna</small></div></div></div>
+      <div class="testi reveal"><div class="stars">★★★★★</div><p data-i="t2"></p><div class="testi-who"><div class="testi-av">AS</div><div><b>Amit Singh</b><br><small>Indore</small></div></div></div>
+      <div class="testi reveal"><div class="stars">★★★★★</div><p data-i="t3"></p><div class="testi-who"><div class="testi-av">RV</div><div><b>Riya Verma</b><br><small>Jaipur</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag" data-i="faq_tag"></span><h2>FAQ</h2></div>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span data-i="faq1_q"></span><span class="plus">+</span></div><div class="faq-a"><p data-i="faq1_a"></p></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span data-i="faq2_q"></span><span class="plus">+</span></div><div class="faq-a"><p data-i="faq2_a"></p></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span data-i="faq3_q"></span><span class="plus">+</span></div><div class="faq-a"><p data-i="faq3_a"></p></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span data-i="faq4_q"></span><span class="plus">+</span></div><div class="faq-a"><p data-i="faq4_a"></p></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap"><div class="cta-band reveal"><h2 data-i="cta_title"></h2><p data-i="cta_sub"></p><button class="btn btn-primary" onclick="openAuth('signup')" data-i="hero_cta1"></button></div></div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo"><svg class="logo-mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="13" fill="#0d7a6f"/><path d="M24 36c-6-4.5-10-8.5-10-13.2 0-3.2 2.4-5.8 5.5-5.8 1.9 0 3.6 1 4.5 2.5.9-1.5 2.6-2.5 4.5-2.5 3.1 0 5.5 2.6 5.5 5.8C34 27.5 30 31.5 24 36Z" fill="#ff6b5b"/></svg>Sehat Saath</a>
+        <p data-i="foot_about"></p>
+      </div>
+      <div class="foot-col"><h5 data-i="foot_product"></h5><a onclick="goto('features')" data-i="nav_features"></a><a onclick="goto('services')" data-i="nav_services"></a><a onclick="goto('pricing')" data-i="nav_pricing"></a></div>
+      <div class="foot-col"><h5 data-i="foot_company"></h5><a data-i="foot_about_l"></a><a data-i="foot_careers"></a><a data-i="foot_contact"></a></div>
+      <div class="foot-col"><h5 data-i="foot_legal"></h5><a data-i="foot_privacy"></a><a data-i="foot_terms"></a><a data-i="foot_security"></a></div>
+    </div>
+    <div class="foot-bot">© 2026 Sehat Saath · <span data-i="foot_made"></span></div>
+  </div>
+</footer>
+</div>
+
+<!-- ============ AUTH ============ -->
+<div class="overlay" id="authOverlay">
+  <div class="modal">
+    <button class="close-x" onclick="closeAuth()">✕</button>
+    <h3 id="authTitle"></h3>
+    <p class="sub" id="authSub"></p>
+    <div class="field" id="nameField"><label data-i="lbl_name"></label><input type="text" id="inName"></div>
+    <div class="field"><label data-i="lbl_email"></label><input type="text" id="inEmail" placeholder="aap@email.com"></div>
+    <div class="field"><label data-i="lbl_pass"></label><input type="password" id="inPass" placeholder="••••••••"></div>
+    <button class="btn btn-primary" id="authBtn" onclick="doAuth()"></button>
+    <p class="switch-line" id="switchLine"></p>
+  </div>
+</div>
+
+<!-- ============ APP ============ -->
+<div class="app" id="app">
+  <div class="app-nav">
+    <div class="wrap app-nav-in">
+      <a class="logo" onclick="goSite()" style="cursor:pointer">
+        <svg class="logo-mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="13" fill="#0d7a6f"/><path d="M24 36c-6-4.5-10-8.5-10-13.2 0-3.2 2.4-5.8 5.5-5.8 1.9 0 3.6 1 4.5 2.5.9-1.5 2.6-2.5 4.5-2.5 3.1 0 5.5 2.6 5.5 5.8C34 27.5 30 31.5 24 36Z" fill="#ff6b5b"/></svg>
+        Sehat Saath
+      </a>
+      <div class="app-tabs">
+        <button class="app-tab active" data-tab="home" onclick="showTab('home',this)">🏠 <span data-i="tab_home"></span></button>
+        <button class="app-tab" data-tab="family" onclick="showTab('family',this)">👨‍👩‍👧 <span data-i="tab_family"></span></button>
+        <button class="app-tab" data-tab="records" onclick="showTab('records',this)">📁 <span data-i="tab_records"></span></button>
+        <button class="app-tab" data-tab="meds" onclick="showTab('meds',this)">🔔 <span data-i="tab_meds"></span></button>
+        <button class="app-tab" data-tab="care" onclick="showTab('care',this)">🏥 <span data-i="tab_care"></span></button>
+        <button class="app-tab" data-tab="settings" onclick="showTab('settings',this)">⚙️ <span data-i="tab_settings"></span></button>
+      </div>
+      <div class="app-right">
+        <div class="lang-dd">
+          <span class="lang-dd-globe">🌐</span>
+          <select id="appLangDD" onchange="setLang(this.value)" aria-label="Language">
+            <option value="en">English</option>
+            <option value="hi">हिंदी</option>
+            <option value="pa">ਪੰਜਾਬੀ</option>
+            <option value="hg">Hinglish</option>
+          </select>
+        </div>
+        <button class="btn btn-ghost btn-sm" onclick="logout()" data-i="logout"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap app-body">
+    <!-- HOME -->
+    <div class="tab-pane active" id="tab-home">
+      <div class="home-hero">
+        <div class="home-hero-bg"></div>
+        <div class="home-hero-in">
+          <div class="hh-date" id="hhDate"></div>
+          <h2 id="greetName"></h2>
+          <p data-i="hc_tagline"></p>
+          <div class="hh-actions">
+            <button class="btn btn-primary btn-sm" onclick="mobGo('care')">🏥 <span data-i="hc_book"></span></button>
+            <button class="btn hh-ghost btn-sm" onclick="testVoice()">🔊 <span data-i="test_voice"></span></button>
+          </div>
+        </div>
+      </div>
+      <div class="trust-strip">
+        <div class="ts-item"><span>🛡️</span><span data-i="trust_v1"></span></div>
+        <div class="ts-item"><span>🔒</span><span data-i="trust_v2"></span></div>
+        <div class="ts-item"><span>🗣️</span><span data-i="trust_v3"></span></div>
+      </div>
+      <div class="stat-row">
+        <div class="stat" onclick="mobGo('family')"><b id="stMembers">0</b><span data-i="st_members"></span></div>
+        <div class="stat" onclick="mobGo('records')"><b id="stRecords">0</b><span data-i="st_records"></span></div>
+        <div class="stat" onclick="mobGo('meds')"><b id="stMeds">0</b><span data-i="st_meds"></span></div>
+        <div class="stat" onclick="mobGo('care')"><b id="stBookings">0</b><span data-i="st_bookings"></span></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>🔔 <span data-i="due_title"></span></h3><button class="btn btn-teal btn-sm" onclick="mobGo('meds')">+ <span data-i="quick_add_med"></span></button></div>
+        <div class="item-list" id="dueList"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>📅 <span data-i="up_title"></span></h3></div>
+        <div class="item-list" id="upBookings"></div>
+      </div>
+    </div>
+
+    <!-- FAMILY -->
+    <div class="tab-pane" id="tab-family">
+      <div class="panel">
+        <div class="panel-head"><h3>👨‍👩‍👧 <span data-i="family_title"></span></h3><button class="btn btn-teal btn-sm" onclick="openMemberForm()">+ <span data-i="add_member"></span></button></div>
+        <div class="inline-form" id="familyForm">
+          <div class="form-row">
+            <div><label class="fl" data-i="lbl_name"></label><input type="text" id="fmName"></div>
+            <div><label class="fl" data-i="lbl_rel"></label><select id="fmRel"></select></div>
+            <div><label class="fl" data-i="lbl_age"></label><input type="number" id="fmAge"></div>
+          </div>
+          <div class="form-divider"><span data-i="hcard_section"></span></div>
+          <div class="form-row">
+            <div><label class="fl" data-i="lbl_blood"></label>
+              <select id="fmBlood"><option value="">—</option><option>A+</option><option>A−</option><option>B+</option><option>B−</option><option>AB+</option><option>AB−</option><option>O+</option><option>O−</option></select>
+            </div>
+            <div><label class="fl" data-i="lbl_emergency"></label><input type="tel" id="fmEmergency" placeholder="+91…"></div>
+          </div>
+          <div class="form-row">
+            <div><label class="fl" data-i="lbl_allergies"></label><input type="text" id="fmAllergies" data-ph="ph_allergies"></div>
+            <div><label class="fl" data-i="lbl_conditions"></label><input type="text" id="fmConditions" data-ph="ph_conditions"></div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary btn-sm" id="fmSaveBtn" onclick="addMember()" data-i="save"></button>
+            <button class="btn btn-ghost btn-sm" id="fmCancelBtn" onclick="cancelMemberEdit()" style="display:none" data-i="cancel"></button>
+          </div>
+        </div>
+        <div class="item-list" id="familyList"></div>
+      </div>
+    </div>
+
+    <!-- RECORDS PRO -->
+    <div class="tab-pane" id="tab-records">
+      <div class="panel">
+        <div class="panel-head"><h3>📁 <span data-i="records_title"></span></h3><button class="btn btn-teal btn-sm" onclick="toggleForm('recordForm')">+ <span data-i="add_record"></span></button></div>
+        <div class="inline-form" id="recordForm">
+          <div class="form-row">
+            <div><label class="fl" data-i="lbl_member"></label><select id="rcMember"></select></div>
+            <div><label class="fl" data-i="lbl_doctor"></label><input type="text" id="rcDoctor" placeholder="Dr. Mehta"></div>
+            <div><label class="fl" data-i="lbl_type"></label><select id="rcType"></select></div>
+            <div><label class="fl" data-i="lbl_date"></label><input type="date" id="rcDate"></div>
+          </div>
+          <div style="margin-bottom:14px"><label class="fl" data-i="lbl_note"></label><textarea id="rcNote" rows="2"></textarea></div>
+          <div style="margin-bottom:14px">
+            <label class="fl" data-i="lbl_file"></label>
+            <div class="filebox" id="rcFileBox" onclick="document.getElementById('rcFile').click()"><span data-i="file_hint"></span></div>
+            <input type="file" id="rcFile" accept="image/*,.pdf" style="display:none" onchange="onFilePick()">
+          </div>
+          <button class="btn btn-primary btn-sm" onclick="addRecord()" data-i="save"></button>
+        </div>
+        <div class="rec-toolbar">
+          <div class="search-box"><span class="si">🔍</span><input type="text" id="recSearch" oninput="renderRecords()" data-ph="search_ph"></div>
+          <div class="chip on" data-f="all" onclick="setRecFilter('all',this)" data-i="filter_all"></div>
+          <div class="chip" data-f="Prescription" onclick="setRecFilter('Prescription',this)" data-i="rt_presc"></div>
+          <div class="chip" data-f="Lab Report" onclick="setRecFilter('Lab Report',this)" data-i="rt_lab"></div>
+          <div class="chip" data-f="Doctor Visit" onclick="setRecFilter('Doctor Visit',this)" data-i="rt_visit"></div>
+        </div>
+        <div class="item-list" id="recordList"></div>
+      </div>
+    </div>
+
+    <!-- MEDS -->
+    <div class="tab-pane" id="tab-meds">
+      <div class="panel">
+        <div class="panel-head"><h3>🔔 <span data-i="meds_title"></span></h3><button class="btn btn-teal btn-sm" onclick="toggleForm('medForm')">+ <span data-i="add_med"></span></button></div>
+        <div class="inline-form" id="medForm">
+          <div class="form-row">
+            <div><label class="fl" data-i="lbl_member"></label><select id="mdMember"></select></div>
+            <div><label class="fl" data-i="lbl_medname"></label><input type="text" id="mdName" placeholder="Metformin 500mg"></div>
+            <div><label class="fl" data-i="lbl_time"></label><input type="time" id="mdTime"></div>
+            <div><label class="fl" data-i="lbl_freq"></label><select id="mdFreq"></select></div>
+          </div>
+          <button class="btn btn-primary btn-sm" onclick="addMed()" data-i="save"></button>
+        </div>
+        <p style="font-size:13px;color:var(--ink-soft);margin-bottom:14px">💡 <span data-i="meds_hint"></span></p>
+        <div class="item-list" id="medList"></div>
+      </div>
+    </div>
+
+    <!-- CARE -->
+    <div class="tab-pane" id="tab-care">
+      <div class="panel">
+        <div class="panel-head"><h3>🏥 <span data-i="care_title"></span></h3></div>
+        <div class="inline-form show" id="careForm" style="display:block">
+          <div class="form-row">
+            <div><label class="fl" data-i="lbl_service"></label><select id="crService"></select></div>
+            <div><label class="fl" data-i="lbl_member"></label><select id="crMember"></select></div>
+            <div><label class="fl" data-i="lbl_date"></label><input type="date" id="crDate"></div>
+          </div>
+          <button class="btn btn-primary btn-sm" onclick="bookCare()" data-i="confirm_booking"></button>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>📋 <span data-i="your_bookings"></span></h3></div>
+        <div class="item-list" id="bookingList"></div>
+      </div>
+    </div>
+
+    <!-- SETTINGS / VOICE -->
+    <div class="tab-pane" id="tab-settings">
+      <div class="panel">
+        <div class="panel-head"><h3>🔊 <span data-i="voice_title"></span></h3></div>
+        <div class="set-grid">
+          <div class="set-card">
+            <div class="row-between"><h4 data-i="voice_on"></h4>
+              <label class="toggle"><input type="checkbox" id="setSound" checked onchange="saveSettings()"><span class="tg"></span></label>
+            </div>
+            <p data-i="voice_on_d"></p>
+          </div>
+          <div class="set-card">
+            <h4 data-i="voice_pick"></h4><p data-i="voice_pick_d"></p>
+            <select id="voiceSelect" onchange="saveSettings()" style="width:100%;padding:10px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;background:#fff"></select>
+          </div>
+          <div class="set-card">
+            <h4 data-i="voice_msg"></h4><p data-i="voice_msg_d"></p>
+            <input type="text" id="voiceMsg" onchange="saveSettings()" style="width:100%;padding:10px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;background:#fff">
+          </div>
+          <div class="set-card">
+            <div class="row-between"><h4 data-i="voice_speed"></h4><span id="speedVal" style="font-weight:700;color:var(--teal)">1.0x</span></div>
+            <p data-i="voice_speed_d"></p>
+            <input type="range" id="voiceRate" min="0.6" max="1.4" step="0.1" value="1" oninput="document.getElementById('speedVal').textContent=this.value+'x'" onchange="saveSettings()" style="width:100%">
+          </div>
+          <div class="set-card">
+            <div class="row-between"><h4 data-i="voice_vibrate"></h4>
+              <label class="toggle"><input type="checkbox" id="setVibrate" checked onchange="saveSettings()"><span class="tg"></span></label>
+            </div>
+            <p data-i="voice_vibrate_d"></p>
+          </div>
+        </div>
+        <div class="form-actions" style="margin-top:18px">
+          <button class="btn btn-teal btn-sm" onclick="testVoice()">🔊 <span data-i="test_voice"></span></button>
+          <button class="btn btn-ghost btn-sm mob-only-logout" onclick="logout()" style="display:none" data-i="logout"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE BOTTOM NAV (app feel) -->
+  <nav class="mob-bottom-nav" id="mobNav">
+    <button class="mob-tab active" data-tab="home" onclick="mobGo('home',this)"><span class="mi">🏠</span><small data-i="tab_home"></small></button>
+    <button class="mob-tab" data-tab="family" onclick="mobGo('family',this)"><span class="mi">👨‍👩‍👧</span><small data-i="tab_family"></small></button>
+    <button class="mob-tab" data-tab="records" onclick="mobGo('records',this)"><span class="mi">📁</span><small data-i="tab_records"></small></button>
+    <button class="mob-tab" data-tab="meds" onclick="mobGo('meds',this)"><span class="mi">🔔</span><small data-i="tab_meds"></small></button>
+    <button class="mob-tab" data-tab="care" onclick="mobGo('care',this)"><span class="mi">🏥</span><small data-i="tab_care"></small></button>
+    <button class="mob-tab" data-tab="settings" onclick="mobGo('settings',this)"><span class="mi">⚙️</span><small data-i="tab_settings"></small></button>
+  </nav>
+</div>
+<div class="alarm-overlay" id="alarmOverlay">
+  <div class="alarm-card">
+    <div class="alarm-ring">💊</div>
+    <h3 data-i="alarm_title"></h3>
+    <div class="am" id="alarmMed"></div>
+    <div class="as" id="alarmFor"></div>
+    <p class="alarm-note" data-i="alarm_ringing"></p>
+    <button class="btn btn-primary" onclick="alarmTaken()" data-i="alarm_taken"></button>
+    <button class="btn btn-ghost" onclick="alarmSnooze()" data-i="alarm_snooze"></button>
+    <button class="btn-text" onclick="silenceAlarm()" data-i="alarm_silence"></button>
+  </div>
+</div>
+
+<!-- EMERGENCY HEALTH CARD -->
+<div class="alarm-overlay hcard-overlay" id="healthCardOverlay">
+  <div class="hcard-modal">
+    <div class="hcard-top-bar">
+      <div class="hcard-brand">❤️ <span data-i="hcard_title"></span></div>
+      <button class="hcard-x" onclick="closeHealthCard()">✕</button>
+    </div>
+    <div class="hcard-body">
+      <div class="hcard-person">
+        <div class="hcard-avatar">🪪</div>
+        <div><h3 id="hcName"></h3><span id="hcRel" class="hcard-rel"></span></div>
+      </div>
+      <div class="hcard-grid">
+        <div class="hcard-cell big-blood"><label data-i="lbl_blood"></label><b id="hcBlood"></b></div>
+        <div class="hcard-cell"><label data-i="lbl_emergency"></label><b id="hcEmergency"></b></div>
+        <div class="hcard-cell"><label data-i="lbl_allergies"></label><b id="hcAllergies"></b></div>
+        <div class="hcard-cell"><label data-i="lbl_conditions"></label><b id="hcConditions"></b></div>
+      </div>
+      <div class="hcard-meds-wrap">
+        <label data-i="hcard_current_meds"></label>
+        <div id="hcMeds"></div>
+      </div>
+      <div class="hcard-foot"><span>🛡️ <span data-i="hcard_foot"></span></span><span id="hcDate2"></span></div>
+    </div>
+    <div class="hcard-actions">
+      <button class="btn btn-primary btn-sm" onclick="shareHealthCard()">📤 <span data-i="hcard_share"></span></button>
+      <button class="btn btn-ghost btn-sm" onclick="closeHealthCard()" data-i="cancel"></button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script>
+/* ============ i18n ============ */
+const I18N = {
+  en:{
+    nav_features:"Features",nav_how:"How it works",nav_services:"Home Care",nav_pricing:"Pricing",nav_login:"Login",nav_signup:"Start Free",
+    hero_tag:"Family Health Platform",hero_title:'Your whole family\u2019s <span class="em">health</span>, in one place.',
+    hero_lead:"All health records, medicine reminders, and home nurse–physio booking — in one simple app. In your language, by your side.",
+    hero_cta1:"Start free →",hero_cta2:"How it works",trust1:"Families joined",trust2:"User rating",trust3:"Cities",
+    hero_badge1:"Medicine time!",hero_badge2:"Nurse booked",hero_card_rel:"Father · 62 yrs",
+    hero_p1:"<b>BP Checkup</b><small>Today 5:00 PM · Dr. Mehta</small>",hero_p2:"<b>Metformin 500mg</b><small>Morning & night · 2 left</small>",hero_p3:"<b>Blood Report</b><small>15 May · Normal</small>",
+    feat_tag:"Three jobs, one platform",feat_title:"Managing health made simple",feat_sub:"Scattered prescriptions, forgotten medicines, and home care — we brought it all together.",
+    f1_t:"Family Health Records",f1_d:"Every member's reports, prescriptions and history in one secure place. Show the doctor anytime.",
+    f2_t:"Voice Medicine Reminders",f2_d:"The app speaks out loud at the right time — \u201cTime to take your medicine.\u201d Pick the voice you like.",
+    f3_t:"Home Care Booking",f3_d:"Nurse, physiotherapist or elderly care — at home. Verified staff, one-tap booking.",
+    how_tag:"Just 4 steps",how_title:"How it works",
+    s1_t:"Create account",s1_d:"Free signup in 30 seconds.",s2_t:"Add family",s2_d:"Add your family members.",s3_t:"Records & meds",s3_d:"Upload reports, set medicine times.",s4_t:"Book care",s4_d:"Call a nurse home when needed.",
+    svc_tag:"Care at home",svc_title:"Home Care Services",svc_sub:"Verified, trained professionals — at your home, on your time.",
+    svc1_t:"Trained Nurse",svc1_d:"Injection, dressing, care",svc2_t:"Physiotherapy",svc2_d:"Home session",svc3_t:"Elderly Care",svc3_d:"Care for elders",svc4_t:"Lab Test at Home",svc4_d:"Sample collection",
+    per_visit:"/visit",per_sess:"/session",per_day:"/day",
+    price_tag:"Pricing",price_title:"A plan for every family",price_sub:"Start free. Upgrade when you need to.",forever:"/forever",per_mo:"/month",
+    pl1_1:"2 family members",pl1_2:"Basic health records",pl1_3:"5 medicine reminders",pl1_4:"Home care booking (per use)",
+    pl2_1:"Unlimited members",pl2_2:"Unlimited records + upload",pl2_3:"Smart voice reminders",pl2_4:"10% off every booking",pl2_5:"Priority support",
+    pl3_1:"All Family Plus features",pl3_2:"Free monthly nurse visit",pl3_3:"Dedicated care manager",pl3_4:"24×7 emergency support",
+    get_started:"Get started",choose_plus:"Get Family Plus",choose_pro:"Get Care Pro",
+    testi_tag:"What people say",testi_title:"Trusted by families",
+    t1:"\u201cAll of Dad's reports are in my phone now. No more searching at the clinic. Such a relief.\u201d",
+    t2:"\u201cMom gets her medicine reminder, and a nurse comes home. I live in another city, but no tension.\u201d",
+    t3:"\u201cIt's in Hindi, it's simple. Even my grandfather uses it himself. Exactly what we needed.\u201d",
+    faq_tag:"Questions",faq1_q:"Is my data safe?",faq1_a:"Yes. Your health data stays encrypted and only you, and whoever you allow, can see it.",
+    faq2_q:"Is it free?",faq2_a:"The free plan is always free — up to 2 members. For more features, choose Family Plus or Care Pro.",
+    faq3_q:"Are home care staff verified?",faq3_a:"Absolutely. All nurses and caretakers are background-verified and trained. There's a rating system too.",
+    faq4_q:"Which cities is it in?",faq4_a:"Currently 50+ cities, with new ones added fast. Records and reminders work everywhere.",
+    cta_title:"Take care of your family's health today",cta_sub:"Create a free account in 30 seconds. No card needed.",
+    foot_about:"Your whole family's health in one place. Records, reminders and home care — in your language.",
+    foot_product:"Product",foot_company:"Company",foot_legal:"Legal",foot_about_l:"About",foot_careers:"Careers",foot_contact:"Contact",foot_privacy:"Privacy",foot_terms:"Terms",foot_security:"Data Security",foot_made:"Made with care in India 🇮🇳",
+    lbl_name:"Full name",lbl_email:"Email or Mobile",lbl_pass:"Password",lbl_rel:"Relation",lbl_age:"Age",lbl_member:"Member",lbl_type:"Type",lbl_date:"Date",lbl_note:"Notes",lbl_doctor:"Doctor",lbl_file:"Attach report (photo/PDF)",lbl_medname:"Medicine name",lbl_time:"Time",lbl_freq:"Frequency",lbl_service:"Service",
+    auth_signup_t:"Create account",auth_signup_s:"Begin your family's health journey",auth_login_t:"Welcome back",auth_login_s:"Log in to your account",
+    auth_signup_b:"Create account",auth_login_b:"Log in",have_acc:"Already have an account?",login_link:"Log in",new_here:"New here?",signup_link:"Create account",
+    tab_home:"Home",tab_family:"Family",tab_records:"Records",tab_meds:"Reminders",tab_care:"Home Care",tab_settings:"Voice",logout:"Logout",
+    home_sub:"Here's your family's health today.",test_voice:"Test voice",st_members:"Family members",st_records:"Health records",st_meds:"Active medicines",st_bookings:"Care bookings",
+    hc_hello:"Good day",hc_tagline:"Everything for your family's health, in one place.",hc_book:"Book Home Care",trust_v1:"Verified nurses",trust_v2:"100% private",trust_v3:"In your language",quick_add_med:"Add reminder",quick_add_rec:"Add record",
+    due_title:"Today's medicines (Due)",up_title:"Upcoming bookings",no_due:"All medicines taken ✅",no_booking:"No bookings. Book from the Home Care tab.",
+    family_title:"Family members",add_member:"Add member",save:"Save",update:"Update",edit:"Edit",cancel:"Cancel",no_member:"No members yet. Add from above.",confirm_del_member:"Remove this member? Their records & reminders will be deleted too.",msg_member_upd:"Member updated ✅",
+    records_title:"Health Records",add_record:"Add record",search_ph:"Search by name, doctor, note…",filter_all:"All",rt_presc:"Prescription",rt_lab:"Lab Report",rt_visit:"Doctor Visit",
+    no_record:"No records yet. Add or upload one.",file_hint:"📎 Click to attach photo or PDF",
+    meds_title:"Medicine Reminders",add_med:"Add medicine",no_med:"No medicines yet. Add a reminder.",meds_hint:"When the time hits, the app will speak out loud and show an alarm. Turn voice on/off in the Voice tab.",
+    care_title:"Book Home Care",confirm_booking:"Confirm booking",your_bookings:"Your bookings",no_bkg:"No bookings yet.",
+    voice_title:"Voice & Reminder Settings",voice_on:"Voice reminders",voice_on_d:"Speak the reminder out loud at medicine time.",
+    voice_pick:"Choose voice",voice_pick_d:"Pick a voice (male/female, language).",voice_msg:"Reminder message",voice_msg_d:"What the app should say.",
+    voice_speed:"Speaking speed",voice_speed_d:"Slower is easier for elders.",
+    alarm_title:"Medicine Time!",alarm_taken:"✓ Taken",alarm_snooze:"⏰ Snooze 5 min",alarm_silence:"Stop sound",alarm_ringing:"Reminder will keep ringing until you mark it taken.",
+    voice_vibrate:"Vibration",voice_vibrate_d:"Phone also vibrates at medicine time, even on silent.",
+    vlang_hi:"Hindi",vlang_en:"Indian English",vlang_pa:"Punjabi",vg_male:"Male",vg_female:"Female",voice_device:"Using device default voice",
+    hcard_section:"Emergency Health Info",lbl_blood:"Blood group",lbl_emergency:"Emergency contact",lbl_allergies:"Allergies",lbl_conditions:"Conditions",ph_allergies:"e.g. Penicillin, dust",ph_conditions:"e.g. Diabetes, BP",
+    hcard_btn:"Health Card",hcard_title:"Emergency Health Card",hcard_current_meds:"Current medicines",hcard_foot:"Sehat Saath verified",hc_yrs:"yrs",hcard_share:"Share with doctor",hcard_share_title:"Emergency Health Card",hcard_copied:"Card copied 📋",
+    msg_fill:"Fill email and password",msg_name:"Enter your name",msg_welcome:"Welcome",msg_logout:"Logged out",msg_member_add:"added",msg_member_del:"Member removed",msg_need_member:"Add a member first",msg_need_date:"Choose a date",msg_rec_saved:"Record saved",msg_rec_del:"Record deleted",msg_need_med:"Enter medicine name and time",msg_rem_set:"Reminder set ⏰",msg_med_del:"Medicine removed",msg_taken:"Marked as taken ✅",msg_pending:"Back to pending",msg_booked:"Booking confirmed! ✅",msg_bkg_cancel:"Booking cancelled",msg_snoozed:"Snoozed 5 minutes",
+    default_voice_msg:"It's time to take your medicine. Please take it now.",
+    freq1:"Once a day",freq2:"Twice a day",freq3:"Thrice a day",freq4:"Once a week",
+    rel_self:"Self",rel_father:"Father",rel_mother:"Mother",rel_spouse:"Spouse",rel_son:"Son",rel_daughter:"Daughter",rel_gpa:"Grandfather",rel_gma:"Grandmother",rel_other:"Other",
+    rt_xray:"X-Ray/Scan",rt_vac:"Vaccination",rt_other:"Other"
+  },
+  hi:{
+    nav_features:"सुविधाएँ",nav_how:"कैसे काम करता है",nav_services:"होम केयर",nav_pricing:"कीमत",nav_login:"लॉगिन",nav_signup:"मुफ़्त शुरू करें",
+    hero_tag:"फैमिली हेल्थ प्लेटफ़ॉर्म",hero_title:'पूरे परिवार की <span class="em">सेहत</span>, एक ही जगह।',
+    hero_lead:"सबके हेल्थ रिकॉर्ड, दवाइयों के रिमाइंडर, और घर पर नर्स–फिज़ियो बुकिंग — सब एक आसान ऐप में। आपकी भाषा में, आपके साथ।",
+    hero_cta1:"मुफ़्त शुरू करें →",hero_cta2:"कैसे काम करता है",trust1:"परिवार जुड़े",trust2:"यूज़र रेटिंग",trust3:"शहर",
+    hero_badge1:"दवाई का समय!",hero_badge2:"नर्स बुक हो गई",hero_card_rel:"पापा · 62 साल",
+    hero_p1:"<b>BP चेकअप</b><small>आज 5:00 PM · डॉ. मेहता</small>",hero_p2:"<b>मेटफॉर्मिन 500mg</b><small>सुबह और रात · 2 बाकी</small>",hero_p3:"<b>ब्लड रिपोर्ट</b><small>15 मई · नॉर्मल</small>",
+    feat_tag:"तीन काम, एक प्लेटफ़ॉर्म",feat_title:"सेहत संभालना हुआ आसान",feat_sub:"बिखरी पर्चियाँ, भूली हुई दवाइयाँ, और घर की देखभाल — हमने सब एक जगह ला दिया।",
+    f1_t:"फैमिली हेल्थ रिकॉर्ड",f1_d:"हर सदस्य की रिपोर्ट, पर्ची और हिस्ट्री एक सुरक्षित जगह। डॉक्टर को जब चाहें दिखाएँ।",
+    f2_t:"बोलने वाले दवाई रिमाइंडर",f2_d:"सही समय पर ऐप ज़ोर से बोलेगा — \u201cदवाई लेने का समय हो गया।\u201d अपनी पसंद की आवाज़ चुनें।",
+    f3_t:"होम केयर बुकिंग",f3_d:"नर्स, फिज़ियोथेरेपिस्ट या बुज़ुर्गों की देखभाल — घर पर। वेरिफाइड स्टाफ, एक टैप में बुकिंग।",
+    how_tag:"सिर्फ़ 4 स्टेप",how_title:"कैसे काम करता है",
+    s1_t:"अकाउंट बनाएँ",s1_d:"30 सेकंड में मुफ़्त साइनअप।",s2_t:"परिवार जोड़ें",s2_d:"अपने सदस्य जोड़ें।",s3_t:"रिकॉर्ड और दवाई",s3_d:"रिपोर्ट अपलोड, दवाई का समय सेट।",s4_t:"केयर बुक करें",s4_d:"ज़रूरत पर घर नर्स बुलाएँ।",
+    svc_tag:"घर पर देखभाल",svc_title:"होम केयर सेवाएँ",svc_sub:"वेरिफाइड, ट्रेंड प्रोफेशनल — आपके घर, आपके समय पर।",
+    svc1_t:"ट्रेंड नर्स",svc1_d:"इंजेक्शन, ड्रेसिंग, देखभाल",svc2_t:"फिज़ियोथेरेपी",svc2_d:"घर पर सेशन",svc3_t:"बुज़ुर्ग देखभाल",svc3_d:"बुज़ुर्गों की देखभाल",svc4_t:"घर पर लैब टेस्ट",svc4_d:"सैंपल कलेक्शन",
+    per_visit:"/विज़िट",per_sess:"/सेशन",per_day:"/दिन",
+    price_tag:"कीमत",price_title:"हर परिवार के लिए प्लान",price_sub:"मुफ़्त से शुरू करें। ज़रूरत पर अपग्रेड करें।",forever:"/हमेशा",per_mo:"/महीना",
+    pl1_1:"2 फैमिली सदस्य",pl1_2:"बेसिक हेल्थ रिकॉर्ड",pl1_3:"5 दवाई रिमाइंडर",pl1_4:"होम केयर बुकिंग (हर बार)",
+    pl2_1:"असीमित सदस्य",pl2_2:"असीमित रिकॉर्ड + अपलोड",pl2_3:"स्मार्ट वॉइस रिमाइंडर",pl2_4:"हर बुकिंग पर 10% छूट",pl2_5:"प्रायोरिटी सपोर्ट",
+    pl3_1:"सभी Family Plus सुविधाएँ",pl3_2:"हर महीने मुफ़्त नर्स विज़िट",pl3_3:"समर्पित केयर मैनेजर",pl3_4:"24×7 इमरजेंसी सपोर्ट",
+    get_started:"शुरू करें",choose_plus:"Family Plus लें",choose_pro:"Care Pro लें",
+    testi_tag:"लोग क्या कहते हैं",testi_title:"परिवारों का भरोसा",
+    t1:"\u201cपापा की सारी रिपोर्ट अब मेरे फ़ोन में हैं। क्लिनिक में ढूँढना नहीं पड़ता। बहुत आराम हो गया।\u201d",
+    t2:"\u201cमाँ को दवाई का रिमाइंडर आता है, और नर्स घर आ जाती है। मैं दूसरे शहर में हूँ, फिर भी टेंशन नहीं।\u201d",
+    t3:"\u201cहिंदी में है, आसान है। मेरे दादाजी भी ख़ुद इस्तेमाल कर लेते हैं। यही तो चाहिए था।\u201d",
+    faq_tag:"सवाल-जवाब",faq1_q:"क्या मेरा डेटा सुरक्षित है?",faq1_a:"हाँ। आपका हेल्थ डेटा एन्क्रिप्टेड रहता है और सिर्फ़ आप व जिसे आप अनुमति दें, वही देख सकते हैं।",
+    faq2_q:"क्या यह मुफ़्त है?",faq2_a:"फ्री प्लान हमेशा मुफ़्त है — 2 सदस्यों तक। ज़्यादा सुविधाओं के लिए Family Plus या Care Pro लें।",
+    faq3_q:"क्या होम केयर स्टाफ वेरिफाइड होते हैं?",faq3_a:"बिल्कुल। सभी नर्स और केयरटेकर बैकग्राउंड-वेरिफाइड और ट्रेंड होते हैं। रेटिंग सिस्टम भी है।",
+    faq4_q:"किन शहरों में उपलब्ध है?",faq4_a:"अभी 50+ शहरों में, और तेज़ी से नए शहर जुड़ रहे हैं। रिकॉर्ड और रिमाइंडर हर जगह काम करते हैं।",
+    cta_title:"आज ही अपने परिवार की सेहत संभालें",cta_sub:"30 सेकंड में मुफ़्त अकाउंट बनाएँ। कोई कार्ड नहीं चाहिए।",
+    foot_about:"पूरे परिवार की सेहत एक ही जगह। रिकॉर्ड, रिमाइंडर और घर पर देखभाल — आपकी भाषा में।",
+    foot_product:"प्रोडक्ट",foot_company:"कंपनी",foot_legal:"लीगल",foot_about_l:"हमारे बारे में",foot_careers:"करियर",foot_contact:"संपर्क",foot_privacy:"प्राइवेसी",foot_terms:"शर्तें",foot_security:"डेटा सुरक्षा",foot_made:"भारत में प्यार से बना 🇮🇳",
+    lbl_name:"पूरा नाम",lbl_email:"ईमेल या मोबाइल",lbl_pass:"पासवर्ड",lbl_rel:"रिश्ता",lbl_age:"उम्र",lbl_member:"सदस्य",lbl_type:"प्रकार",lbl_date:"तारीख़",lbl_note:"नोट",lbl_doctor:"डॉक्टर",lbl_file:"रिपोर्ट लगाएँ (फ़ोटो/PDF)",lbl_medname:"दवाई का नाम",lbl_time:"समय",lbl_freq:"कितनी बार",lbl_service:"सेवा",
+    auth_signup_t:"अकाउंट बनाएँ",auth_signup_s:"अपने परिवार की सेहत का सफ़र शुरू करें",auth_login_t:"वापस आने पर स्वागत है",auth_login_s:"अपने अकाउंट में लॉगिन करें",
+    auth_signup_b:"अकाउंट बनाएँ",auth_login_b:"लॉगिन करें",have_acc:"पहले से अकाउंट है?",login_link:"लॉगिन करें",new_here:"नए हैं?",signup_link:"अकाउंट बनाएँ",
+    tab_home:"होम",tab_family:"परिवार",tab_records:"रिकॉर्ड",tab_meds:"रिमाइंडर",tab_care:"होम केयर",tab_settings:"आवाज़",logout:"लॉगआउट",
+    home_sub:"आज आपके परिवार की सेहत का हाल।",test_voice:"आवाज़ टेस्ट करें",st_members:"फैमिली सदस्य",st_records:"हेल्थ रिकॉर्ड",st_meds:"चालू दवाइयाँ",st_bookings:"केयर बुकिंग",
+    hc_hello:"नमस्ते",hc_tagline:"परिवार की सेहत का सब कुछ, एक ही जगह।",hc_book:"होम केयर बुक करें",trust_v1:"वेरिफाइड नर्स",trust_v2:"100% प्राइवेट",trust_v3:"आपकी भाषा में",quick_add_med:"रिमाइंडर जोड़ें",quick_add_rec:"रिकॉर्ड जोड़ें",
+    due_title:"आज की दवाइयाँ (बाकी)",up_title:"आने वाली बुकिंग",no_due:"सभी दवाइयाँ ली जा चुकीं ✅",no_booking:"कोई बुकिंग नहीं। होम केयर टैब से बुक करें।",
+    family_title:"परिवार के सदस्य",add_member:"सदस्य जोड़ें",save:"सेव करें",update:"अपडेट करें",edit:"एडिट",cancel:"रद्द करें",no_member:"कोई सदस्य नहीं। ऊपर से जोड़ें।",confirm_del_member:"इस सदस्य को हटाएँ? इनके रिकॉर्ड और रिमाइंडर भी हट जाएँगे।",msg_member_upd:"सदस्य अपडेट हुआ ✅",
+    records_title:"हेल्थ रिकॉर्ड",add_record:"रिकॉर्ड जोड़ें",search_ph:"नाम, डॉक्टर, नोट से खोजें…",filter_all:"सभी",rt_presc:"पर्ची",rt_lab:"लैब रिपोर्ट",rt_visit:"डॉक्टर विज़िट",
+    no_record:"कोई रिकॉर्ड नहीं। जोड़ें या अपलोड करें।",file_hint:"📎 फ़ोटो या PDF लगाने के लिए क्लिक करें",
+    meds_title:"दवाई रिमाइंडर",add_med:"दवाई जोड़ें",no_med:"कोई दवाई नहीं। रिमाइंडर जोड़ें।",meds_hint:"समय होते ही ऐप ज़ोर से बोलेगा और अलार्म दिखाएगा। आवाज़ चालू/बंद आवाज़ टैब में करें।",
+    care_title:"होम केयर बुक करें",confirm_booking:"बुकिंग कन्फर्म करें",your_bookings:"आपकी बुकिंग",no_bkg:"अभी कोई बुकिंग नहीं।",
+    voice_title:"आवाज़ और रिमाइंडर सेटिंग",voice_on:"बोलने वाले रिमाइंडर",voice_on_d:"दवाई के समय रिमाइंडर ज़ोर से बोलें।",
+    voice_pick:"आवाज़ चुनें",voice_pick_d:"आवाज़ चुनें (पुरुष/महिला, भाषा)।",voice_msg:"रिमाइंडर संदेश",voice_msg_d:"ऐप को क्या बोलना चाहिए।",
+    voice_speed:"बोलने की गति",voice_speed_d:"धीमी आवाज़ बुज़ुर्गों के लिए आसान है।",
+    alarm_title:"दवाई का समय!",alarm_taken:"✓ ले लिया",alarm_snooze:"⏰ 5 मिनट बाद",alarm_silence:"आवाज़ बंद करें",alarm_ringing:"जब तक 'ले लिया' नहीं दबाएँगे, रिमाइंडर बजता रहेगा।",
+    voice_vibrate:"वाइब्रेशन",voice_vibrate_d:"दवाई के समय फ़ोन वाइब्रेट भी होगा, साइलेंट पर भी।",
+    vlang_hi:"हिंदी",vlang_en:"इंडियन इंग्लिश",vlang_pa:"पंजाबी",vg_male:"पुरुष",vg_female:"महिला",voice_device:"डिवाइस की डिफ़ॉल्ट आवाज़",
+    hcard_section:"इमरजेंसी हेल्थ जानकारी",lbl_blood:"ब्लड ग्रुप",lbl_emergency:"इमरजेंसी कॉन्टैक्ट",lbl_allergies:"एलर्जी",lbl_conditions:"बीमारियाँ",ph_allergies:"जैसे पेनिसिलिन, धूल",ph_conditions:"जैसे शुगर, BP",
+    hcard_btn:"हेल्थ कार्ड",hcard_title:"इमरजेंसी हेल्थ कार्ड",hcard_current_meds:"चालू दवाइयाँ",hcard_foot:"सेहत साथ वेरिफाइड",hc_yrs:"साल",hcard_share:"डॉक्टर को भेजें",hcard_share_title:"इमरजेंसी हेल्थ कार्ड",hcard_copied:"कार्ड कॉपी हुआ 📋",
+    msg_fill:"ईमेल और पासवर्ड भरें",msg_name:"अपना नाम भरें",msg_welcome:"स्वागत है",msg_logout:"लॉगआउट हो गया",msg_member_add:"जुड़ गए",msg_member_del:"सदस्य हटा दिया",msg_need_member:"पहले एक सदस्य जोड़ें",msg_need_date:"तारीख़ चुनें",msg_rec_saved:"रिकॉर्ड सेव हो गया",msg_rec_del:"रिकॉर्ड हटाया",msg_need_med:"दवाई का नाम और समय भरें",msg_rem_set:"रिमाइंडर सेट हो गया ⏰",msg_med_del:"दवाई हटाई",msg_taken:"ले लिया मार्क किया ✅",msg_pending:"वापस बाकी",msg_booked:"बुकिंग कन्फर्म! ✅",msg_bkg_cancel:"बुकिंग कैंसिल",msg_snoozed:"5 मिनट के लिए टाला",
+    default_voice_msg:"दवाई लेने का समय हो गया है। कृपया अभी दवाई लें।",
+    freq1:"रोज़ 1 बार",freq2:"रोज़ 2 बार",freq3:"रोज़ 3 बार",freq4:"हफ़्ते में 1 बार",
+    rel_self:"ख़ुद",rel_father:"पापा",rel_mother:"माँ",rel_spouse:"पति/पत्नी",rel_son:"बेटा",rel_daughter:"बेटी",rel_gpa:"दादा",rel_gma:"दादी",rel_other:"अन्य",
+    rt_xray:"X-Ray/स्कैन",rt_vac:"टीकाकरण",rt_other:"अन्य"
+  },
+  hg:{
+    nav_features:"Features",nav_how:"Kaise kaam karta hai",nav_services:"Home Care",nav_pricing:"Pricing",nav_login:"Login",nav_signup:"Free Shuru Karein",
+    hero_tag:"Family Health Platform",hero_title:'Poore parivar ki <span class="em">sehat</span>, ek hi jagah.',
+    hero_lead:"Sabke health records, dawaiyon ke reminders, aur ghar par nurse–physio booking — sab ek simple app mein. Apni bhasha mein, aapke saath.",
+    hero_cta1:"Free shuru karein →",hero_cta2:"Kaise kaam karta hai",trust1:"Parivar judey",trust2:"User rating",trust3:"Sheher",
+    hero_badge1:"Dawai ka time!",hero_badge2:"Nurse booked",hero_card_rel:"Papa · 62 saal",
+    hero_p1:"<b>BP Checkup</b><small>Aaj 5:00 PM · Dr. Mehta</small>",hero_p2:"<b>Metformin 500mg</b><small>Subah & raat · 2 baaki</small>",hero_p3:"<b>Blood Report</b><small>15 May · Normal</small>",
+    feat_tag:"Teen kaam, ek platform",feat_title:"Sehat sambhalna hua aasaan",feat_sub:"Bikhri parchiyaan, bhooli dawaiyan, aur ghar ki dekhbhaal — humne sab ek jagah laa diya.",
+    f1_t:"Family Health Records",f1_d:"Har member ki reports, parchi aur history ek surakshit jagah. Doctor ko jab chaho dikhao.",
+    f2_t:"Bolne Wale Reminders",f2_d:"Sahi time par app zor se bolega — \u201cDawai lene ka time ho gaya.\u201d Apni pasand ki awaaz chuno.",
+    f3_t:"Home Care Booking",f3_d:"Nurse, physiotherapist ya elderly care — ghar par. Verified staff, ek tap booking.",
+    how_tag:"Sirf 4 step",how_title:"Kaise kaam karta hai",
+    s1_t:"Account banao",s1_d:"30 second mein free signup.",s2_t:"Parivar jodo",s2_d:"Apne members add karein.",s3_t:"Records & dawai",s3_d:"Reports upload, dawai ka time set.",s4_t:"Care book karo",s4_d:"Zaroorat pe ghar nurse bulao.",
+    svc_tag:"Ghar par dekhbhaal",svc_title:"Home Care Services",svc_sub:"Verified, trained professionals — aapke ghar, aapke time.",
+    svc1_t:"Trained Nurse",svc1_d:"Injection, dressing, care",svc2_t:"Physiotherapy",svc2_d:"Ghar par session",svc3_t:"Elderly Care",svc3_d:"Buzurgon ki dekhbhaal",svc4_t:"Lab Test at Home",svc4_d:"Sample collection",
+    per_visit:"/visit",per_sess:"/session",per_day:"/day",
+    price_tag:"Pricing",price_title:"Har parivar ke liye plan",price_sub:"Free se shuru karein. Zaroorat pe upgrade.",forever:"/hamesha",per_mo:"/mahina",
+    pl1_1:"2 family members",pl1_2:"Basic health records",pl1_3:"5 medicine reminders",pl1_4:"Home care booking (per use)",
+    pl2_1:"Unlimited members",pl2_2:"Unlimited records + upload",pl2_3:"Smart voice reminders",pl2_4:"Har booking pe 10% off",pl2_5:"Priority support",
+    pl3_1:"Sab Family Plus features",pl3_2:"Har mahina free nurse visit",pl3_3:"Dedicated care manager",pl3_4:"24×7 emergency support",
+    get_started:"Shuru karein",choose_plus:"Family Plus lein",choose_pro:"Care Pro lein",
+    testi_tag:"Log kya kehte hain",testi_title:"Parivaron ka bharosa",
+    t1:"\u201cPapa ki saari reports ab phone mein hain. Clinic mein dhoondhna nahi padta. Bahut aaram ho gaya.\u201d",
+    t2:"\u201cMaa ko dawai reminder aata hai, nurse ghar aa jaati hai. Main dusre sheher mein hoon, fir bhi tension nahi.\u201d",
+    t3:"\u201cHindi mein hai, simple hai. Mere dadaji bhi khud use kar lete hain. Yahi to chahiye tha.\u201d",
+    faq_tag:"Sawaal-jawaab",faq1_q:"Kya mera data surakshit hai?",faq1_a:"Haan. Aapka health data encrypted rehta hai, sirf aap aur jise aap permission dein wahi dekh sakte hain.",
+    faq2_q:"Kya yeh free hai?",faq2_a:"Free plan hamesha free hai — 2 members tak. Zyada features ke liye Family Plus ya Care Pro lein.",
+    faq3_q:"Home care staff verified hote hain?",faq3_a:"Bilkul. Sabhi nurses aur caretakers background-verified aur trained hote hain. Rating system bhi hai.",
+    faq4_q:"Kaunse sheher mein hai?",faq4_a:"Abhi 50+ sheher mein, aur naye sheher tezi se jud rahe hain. Records aur reminders har jagah kaam karte hain.",
+    cta_title:"Aaj hi apne parivar ki sehat sambhalein",cta_sub:"30 second mein free account banayein. Koi card nahi chahiye.",
+    foot_about:"Poore parivar ki sehat ek hi jagah. Records, reminders aur ghar par dekhbhaal — aapki bhasha mein.",
+    foot_product:"Product",foot_company:"Company",foot_legal:"Legal",foot_about_l:"About",foot_careers:"Careers",foot_contact:"Contact",foot_privacy:"Privacy",foot_terms:"Terms",foot_security:"Data Security",foot_made:"Made with care in India 🇮🇳",
+    lbl_name:"Poora naam",lbl_email:"Email ya Mobile",lbl_pass:"Password",lbl_rel:"Rishta",lbl_age:"Umar",lbl_member:"Member",lbl_type:"Type",lbl_date:"Date",lbl_note:"Note",lbl_doctor:"Doctor",lbl_file:"Report lagayein (photo/PDF)",lbl_medname:"Dawai ka naam",lbl_time:"Time",lbl_freq:"Kitni baar",lbl_service:"Service",
+    auth_signup_t:"Account banayein",auth_signup_s:"Apne parivar ki sehat ka safar shuru karein",auth_login_t:"Wapas aane par swagat",auth_login_s:"Apne account mein login karein",
+    auth_signup_b:"Account banayein",auth_login_b:"Login karein",have_acc:"Pehle se account hai?",login_link:"Login karein",new_here:"Naye hain?",signup_link:"Account banayein",
+    tab_home:"Home",tab_family:"Parivar",tab_records:"Records",tab_meds:"Reminder",tab_care:"Home Care",tab_settings:"Awaaz",logout:"Logout",
+    home_sub:"Aaj aapke parivar ki sehat ka haal.",test_voice:"Awaaz test karein",st_members:"Family members",st_records:"Health records",st_meds:"Active dawaiyan",st_bookings:"Care bookings",
+    hc_hello:"Namaste",hc_tagline:"Parivar ki sehat ka sab kuch, ek hi jagah.",hc_book:"Home Care book karein",trust_v1:"Verified nurses",trust_v2:"100% private",trust_v3:"Aapki bhasha mein",quick_add_med:"Reminder jodein",quick_add_rec:"Record jodein",
+    due_title:"Aaj ki dawaiyan (Due)",up_title:"Aane wali bookings",no_due:"Sab dawaiyan li ja chuki ✅",no_booking:"Koi booking nahi. Home Care tab se book karein.",
+    family_title:"Parivar ke members",add_member:"Member jodein",save:"Save karein",update:"Update karein",edit:"Edit",cancel:"Cancel",no_member:"Koi member nahi. Upar se jodein.",confirm_del_member:"Is member ko hatayein? Inke records aur reminders bhi hat jayenge.",msg_member_upd:"Member update ho gaya ✅",
+    records_title:"Health Records",add_record:"Record jodein",search_ph:"Naam, doctor, note se khojein…",filter_all:"Sab",rt_presc:"Prescription",rt_lab:"Lab Report",rt_visit:"Doctor Visit",
+    no_record:"Koi record nahi. Add ya upload karein.",file_hint:"📎 Photo ya PDF lagane ke liye click karein",
+    meds_title:"Medicine Reminders",add_med:"Dawai jodein",no_med:"Koi dawai nahi. Reminder add karein.",meds_hint:"Time hote hi app zor se bolega aur alarm dikhayega. Awaaz on/off Awaaz tab mein karein.",
+    care_title:"Home Care Book karein",confirm_booking:"Booking confirm karein",your_bookings:"Aapki bookings",no_bkg:"Abhi koi booking nahi.",
+    voice_title:"Awaaz aur Reminder Settings",voice_on:"Bolne wale reminders",voice_on_d:"Dawai ke time reminder zor se bole.",
+    voice_pick:"Awaaz chunein",voice_pick_d:"Awaaz chunein (male/female, bhasha).",voice_msg:"Reminder message",voice_msg_d:"App ko kya bolna chahiye.",
+    voice_speed:"Bolne ki speed",voice_speed_d:"Dheemi awaaz buzurgon ke liye aasaan hai.",
+    alarm_title:"Dawai ka Time!",alarm_taken:"✓ Le liya",alarm_snooze:"⏰ 5 min baad",alarm_silence:"Awaaz band karein",alarm_ringing:"Jab tak 'Le liya' nahi dabayenge, reminder bajta rahega.",
+    voice_vibrate:"Vibration",voice_vibrate_d:"Dawai ke time phone vibrate bhi hoga, silent par bhi.",
+    vlang_hi:"Hindi",vlang_en:"Indian English",vlang_pa:"Punjabi",vg_male:"Male",vg_female:"Female",voice_device:"Device ki default awaaz",
+    hcard_section:"Emergency Health Info",lbl_blood:"Blood group",lbl_emergency:"Emergency contact",lbl_allergies:"Allergy",lbl_conditions:"Bimariyan",ph_allergies:"jaise Penicillin, dhool",ph_conditions:"jaise Sugar, BP",
+    hcard_btn:"Health Card",hcard_title:"Emergency Health Card",hcard_current_meds:"Chalu dawaiyan",hcard_foot:"Sehat Saath verified",hc_yrs:"saal",hcard_share:"Doctor ko bhejein",hcard_share_title:"Emergency Health Card",hcard_copied:"Card copy hua 📋",
+    msg_fill:"Email aur password bharein",msg_name:"Apna naam bharein",msg_welcome:"Swagat hai",msg_logout:"Logout ho gaya",msg_member_add:"jud gaye",msg_member_del:"Member hata diya",msg_need_member:"Pehle ek member jodein",msg_need_date:"Date chunein",msg_rec_saved:"Record save ho gaya",msg_rec_del:"Record hataya",msg_need_med:"Dawai ka naam aur time bharein",msg_rem_set:"Reminder set ho gaya ⏰",msg_med_del:"Dawai hatayi",msg_taken:"Le liya mark kiya ✅",msg_pending:"Wapas pending",msg_booked:"Booking confirm! ✅",msg_bkg_cancel:"Booking cancel",msg_snoozed:"5 minute ke liye snooze",
+    default_voice_msg:"Dawai lene ka time ho gaya hai. Kripya abhi dawai lein.",
+    freq1:"Roz 1 baar",freq2:"Roz 2 baar",freq3:"Roz 3 baar",freq4:"Hafte mein 1 baar",
+    rel_self:"Khud",rel_father:"Papa",rel_mother:"Maa",rel_spouse:"Pati/Patni",rel_son:"Beta",rel_daughter:"Beti",rel_gpa:"Dada",rel_gma:"Dadi",rel_other:"Anya",
+    rt_xray:"X-Ray/Scan",rt_vac:"Vaccination",rt_other:"Anya"
+  },
+  pa:{
+    nav_features:"ਫੀਚਰ",nav_how:"ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ",nav_services:"ਹੋਮ ਕੇਅਰ",nav_pricing:"ਕੀਮਤ",nav_login:"ਲੌਗਇਨ",nav_signup:"ਮੁਫ਼ਤ ਸ਼ੁਰੂ ਕਰੋ",
+    hero_tag:"ਪਰਿਵਾਰ ਸਿਹਤ ਪਲੇਟਫਾਰਮ",hero_title:'ਪੂਰੇ ਪਰਿਵਾਰ ਦੀ <span class="em">ਸਿਹਤ</span>, ਇੱਕੋ ਥਾਂ।',
+    hero_lead:"ਸਾਰੇ ਹੈਲਥ ਰਿਕਾਰਡ, ਦਵਾਈ ਰਿਮਾਈਂਡਰ ਅਤੇ ਘਰ ਨਰਸ–ਫਿਜ਼ਿਓ ਬੁਕਿੰਗ — ਇੱਕ ਸੌਖੀ ਐਪ ਵਿੱਚ। ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਵਿੱਚ।",
+    hero_cta1:"ਮੁਫ਼ਤ ਸ਼ੁਰੂ ਕਰੋ →",hero_cta2:"ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ",trust1:"ਪਰਿਵਾਰ ਜੁੜੇ",trust2:"ਯੂਜ਼ਰ ਰੇਟਿੰਗ",trust3:"ਸ਼ਹਿਰ",
+    hero_badge1:"ਦਵਾਈ ਦਾ ਸਮਾਂ!",hero_badge2:"ਨਰਸ ਬੁੱਕ ਹੋਈ",hero_card_rel:"ਪਿਤਾ · 62 ਸਾਲ",
+    hero_p1:"<b>BP ਚੈੱਕਅਪ</b><small>ਅੱਜ 5:00 PM · ਡਾ. ਮਹਿਤਾ</small>",hero_p2:"<b>Metformin 500mg</b><small>ਸਵੇਰ ਤੇ ਰਾਤ · 2 ਬਾਕੀ</small>",hero_p3:"<b>ਖੂਨ ਰਿਪੋਰਟ</b><small>15 ਮਈ · ਠੀਕ</small>",
+    feat_tag:"ਤਿੰਨ ਕੰਮ, ਇੱਕ ਪਲੇਟਫਾਰਮ",feat_title:"ਸਿਹਤ ਸੰਭਾਲਣਾ ਹੋਇਆ ਸੌਖਾ",feat_sub:"ਖਿੱਲਰੀਆਂ ਪਰਚੀਆਂ, ਭੁੱਲੀਆਂ ਦਵਾਈਆਂ ਤੇ ਘਰ ਦੀ ਦੇਖਭਾਲ — ਸਭ ਇੱਕ ਥਾਂ।",
+    f1_t:"ਪਰਿਵਾਰ ਹੈਲਥ ਰਿਕਾਰਡ",f1_d:"ਹਰ ਮੈਂਬਰ ਦੀਆਂ ਰਿਪੋਰਟਾਂ, ਪਰਚੀਆਂ ਤੇ ਇਤਿਹਾਸ ਇੱਕ ਸੁਰੱਖਿਅਤ ਥਾਂ। ਡਾਕਟਰ ਨੂੰ ਕਦੇ ਵੀ ਦਿਖਾਓ।",
+    f2_t:"ਆਵਾਜ਼ ਦਵਾਈ ਰਿਮਾਈਂਡਰ",f2_d:"ਐਪ ਸਹੀ ਸਮੇਂ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਬੋਲਦੀ ਹੈ — \u201cਦਵਾਈ ਲੈਣ ਦਾ ਸਮਾਂ।\u201d ਆਪਣੀ ਪਸੰਦ ਦੀ ਆਵਾਜ਼ ਚੁਣੋ।",
+    f3_t:"ਹੋਮ ਕੇਅਰ ਬੁਕਿੰਗ",f3_d:"ਨਰਸ, ਫਿਜ਼ਿਓ ਜਾਂ ਬਜ਼ੁਰਗ ਦੇਖਭਾਲ — ਘਰ ਵਿੱਚ। ਵੈਰੀਫਾਈਡ ਸਟਾਫ, ਇੱਕ ਟੈਪ ਬੁਕਿੰਗ।",
+    how_tag:"ਸਿਰਫ਼ 4 ਕਦਮ",how_title:"ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ",
+    s1_t:"ਖਾਤਾ ਬਣਾਓ",s1_d:"30 ਸਕਿੰਟ ਵਿੱਚ ਮੁਫ਼ਤ ਸਾਈਨਅਪ।",s2_t:"ਪਰਿਵਾਰ ਜੋੜੋ",s2_d:"ਆਪਣੇ ਪਰਿਵਾਰ ਮੈਂਬਰ ਜੋੜੋ।",s3_t:"ਰਿਕਾਰਡ ਤੇ ਦਵਾਈ",s3_d:"ਰਿਪੋਰਟਾਂ ਅਪਲੋਡ ਕਰੋ, ਦਵਾਈ ਦਾ ਸਮਾਂ ਸੈੱਟ ਕਰੋ।",s4_t:"ਕੇਅਰ ਬੁੱਕ ਕਰੋ",s4_d:"ਲੋੜ ਪੈਣ 'ਤੇ ਘਰ ਨਰਸ ਬੁਲਾਓ।",
+    svc_tag:"ਘਰ ਵਿੱਚ ਦੇਖਭਾਲ",svc_title:"ਹੋਮ ਕੇਅਰ ਸੇਵਾਵਾਂ",svc_sub:"ਵੈਰੀਫਾਈਡ, ਟ੍ਰੇਂਡ ਪ੍ਰੋਫੈਸ਼ਨਲ — ਤੁਹਾਡੇ ਘਰ, ਤੁਹਾਡੇ ਸਮੇਂ 'ਤੇ।",
+    svc1_t:"ਟ੍ਰੇਂਡ ਨਰਸ",svc1_d:"ਟੀਕਾ, ਡ੍ਰੈਸਿੰਗ, ਦੇਖਭਾਲ",svc2_t:"ਫਿਜ਼ਿਓਥੈਰੇਪੀ",svc2_d:"ਘਰ ਸੈਸ਼ਨ",svc3_t:"ਬਜ਼ੁਰਗ ਦੇਖਭਾਲ",svc3_d:"ਬਜ਼ੁਰਗਾਂ ਦੀ ਦੇਖਭਾਲ",svc4_t:"ਘਰ ਲੈਬ ਟੈਸਟ",svc4_d:"ਸੈਂਪਲ ਕਲੈਕਸ਼ਨ",
+    per_visit:"/ਵਿਜ਼ਿਟ",per_sess:"/ਸੈਸ਼ਨ",per_day:"/ਦਿਨ",
+    price_tag:"ਕੀਮਤ",price_title:"ਹਰ ਪਰਿਵਾਰ ਲਈ ਪਲਾਨ",price_sub:"ਮੁਫ਼ਤ ਸ਼ੁਰੂ ਕਰੋ। ਲੋੜ 'ਤੇ ਅਪਗ੍ਰੇਡ ਕਰੋ।",forever:"/ਹਮੇਸ਼ਾ",per_mo:"/ਮਹੀਨਾ",
+    pl1_1:"2 ਪਰਿਵਾਰ ਮੈਂਬਰ",pl1_2:"ਬੇਸਿਕ ਹੈਲਥ ਰਿਕਾਰਡ",pl1_3:"5 ਦਵਾਈ ਰਿਮਾਈਂਡਰ",pl1_4:"ਹੋਮ ਕੇਅਰ ਬੁਕਿੰਗ (ਪ੍ਰਤੀ ਵਾਰ)",
+    pl2_1:"ਅਨਲਿਮਟਿਡ ਮੈਂਬਰ",pl2_2:"ਅਨਲਿਮਟਿਡ ਰਿਕਾਰਡ + ਅਪਲੋਡ",pl2_3:"ਸਮਾਰਟ ਆਵਾਜ਼ ਰਿਮਾਈਂਡਰ",pl2_4:"ਹਰ ਬੁਕਿੰਗ 'ਤੇ 10% ਛੋਟ",pl2_5:"ਪ੍ਰਾਇਓਰਿਟੀ ਸਪੋਰਟ",
+    pl3_1:"ਸਾਰੇ Family Plus ਫੀਚਰ",pl3_2:"ਹਰ ਮਹੀਨੇ ਮੁਫ਼ਤ ਨਰਸ ਵਿਜ਼ਿਟ",pl3_3:"ਸਮਰਪਿਤ ਕੇਅਰ ਮੈਨੇਜਰ",pl3_4:"24×7 ਐਮਰਜੈਂਸੀ ਸਪੋਰਟ",
+    get_started:"ਸ਼ੁਰੂ ਕਰੋ",choose_plus:"Family Plus ਲਓ",choose_pro:"Care Pro ਲਓ",
+    testi_tag:"ਲੋਕ ਕੀ ਕਹਿੰਦੇ ਹਨ",testi_title:"ਪਰਿਵਾਰਾਂ ਦਾ ਭਰੋਸਾ",
+    t1:"\u201cਪਾਪਾ ਦੀਆਂ ਸਾਰੀਆਂ ਰਿਪੋਰਟਾਂ ਹੁਣ ਮੇਰੇ ਫ਼ੋਨ ਵਿੱਚ ਹਨ। ਕਲੀਨਿਕ 'ਤੇ ਖੋਜਣਾ ਖ਼ਤਮ। ਬੜਾ ਆਰਾਮ ਹੈ।\u201d",
+    t2:"\u201cਮਾਂ ਨੂੰ ਦਵਾਈ ਦਾ ਰਿਮਾਈਂਡਰ ਮਿਲਦਾ ਹੈ ਤੇ ਨਰਸ ਘਰ ਆਉਂਦੀ ਹੈ। ਮੈਂ ਦੂਜੇ ਸ਼ਹਿਰ ਹਾਂ, ਪਰ ਕੋਈ ਟੈਨਸ਼ਨ ਨਹੀਂ।\u201d",
+    t3:"\u201cਇਹ ਪੰਜਾਬੀ ਵਿੱਚ ਹੈ, ਸੌਖੀ ਹੈ। ਮੇਰੇ ਦਾਦਾ ਜੀ ਵੀ ਖ਼ੁਦ ਵਰਤਦੇ ਹਨ। ਸਾਨੂੰ ਇਹੀ ਚਾਹੀਦਾ ਸੀ।\u201d",
+    faq_tag:"ਸਵਾਲ",faq1_q:"ਕੀ ਮੇਰਾ ਡਾਟਾ ਸੁਰੱਖਿਅਤ ਹੈ?",faq1_a:"ਹਾਂ। ਤੁਹਾਡਾ ਹੈਲਥ ਡਾਟਾ ਐਨਕ੍ਰਿਪਟਿਡ ਰਹਿੰਦਾ ਹੈ ਤੇ ਸਿਰਫ਼ ਤੁਸੀਂ ਤੇ ਜਿਸਨੂੰ ਤੁਸੀਂ ਇਜਾਜ਼ਤ ਦਿਓ, ਦੇਖ ਸਕਦੇ ਹਨ।",
+    faq2_q:"ਕੀ ਇਹ ਮੁਫ਼ਤ ਹੈ?",faq2_a:"ਫ੍ਰੀ ਪਲਾਨ ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ ਹੈ — 2 ਮੈਂਬਰ ਤੱਕ। ਵੱਧ ਫੀਚਰ ਲਈ Family Plus ਜਾਂ Care Pro ਲਓ।",
+    faq3_q:"ਕੀ ਹੋਮ ਕੇਅਰ ਸਟਾਫ ਵੈਰੀਫਾਈਡ ਹੈ?",faq3_a:"ਬਿਲਕੁਲ। ਸਾਰੀਆਂ ਨਰਸਾਂ ਤੇ ਕੇਅਰਟੇਕਰ ਬੈਕਗ੍ਰਾਊਂਡ-ਵੈਰੀਫਾਈਡ ਤੇ ਟ੍ਰੇਂਡ ਹਨ। ਰੇਟਿੰਗ ਸਿਸਟਮ ਵੀ ਹੈ।",
+    faq4_q:"ਕਿਹੜੇ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਹੈ?",faq4_a:"ਹੁਣ 50+ ਸ਼ਹਿਰ, ਨਵੇਂ ਤੇਜ਼ੀ ਨਾਲ ਜੁੜ ਰਹੇ। ਰਿਕਾਰਡ ਤੇ ਰਿਮਾਈਂਡਰ ਹਰ ਥਾਂ ਚੱਲਦੇ ਹਨ।",
+    cta_title:"ਅੱਜ ਹੀ ਆਪਣੇ ਪਰਿਵਾਰ ਦੀ ਸਿਹਤ ਦਾ ਖ਼ਿਆਲ ਰੱਖੋ",cta_sub:"30 ਸਕਿੰਟ ਵਿੱਚ ਮੁਫ਼ਤ ਖਾਤਾ ਬਣਾਓ। ਕਾਰਡ ਦੀ ਲੋੜ ਨਹੀਂ।",
+    foot_about:"ਪੂਰੇ ਪਰਿਵਾਰ ਦੀ ਸਿਹਤ ਇੱਕ ਥਾਂ। ਰਿਕਾਰਡ, ਰਿਮਾਈਂਡਰ ਤੇ ਹੋਮ ਕੇਅਰ — ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਵਿੱਚ।",
+    foot_product:"ਪ੍ਰੋਡਕਟ",foot_company:"ਕੰਪਨੀ",foot_legal:"ਕਾਨੂੰਨੀ",foot_about_l:"ਸਾਡੇ ਬਾਰੇ",foot_careers:"ਕਰੀਅਰ",foot_contact:"ਸੰਪਰਕ",foot_privacy:"ਪ੍ਰਾਈਵੇਸੀ",foot_terms:"ਸ਼ਰਤਾਂ",foot_security:"ਡਾਟਾ ਸੁਰੱਖਿਆ",foot_made:"ਭਾਰਤ ਵਿੱਚ ਪਿਆਰ ਨਾਲ ਬਣਾਇਆ 🇮🇳",
+    lbl_name:"ਪੂਰਾ ਨਾਮ",lbl_email:"ਈਮੇਲ ਜਾਂ ਮੋਬਾਈਲ",lbl_pass:"ਪਾਸਵਰਡ",lbl_rel:"ਰਿਸ਼ਤਾ",lbl_age:"ਉਮਰ",lbl_member:"ਮੈਂਬਰ",lbl_type:"ਕਿਸਮ",lbl_date:"ਤਾਰੀਖ਼",lbl_note:"ਨੋਟ",lbl_doctor:"ਡਾਕਟਰ",lbl_file:"ਰਿਪੋਰਟ ਲਗਾਓ (ਫ਼ੋਟੋ/PDF)",lbl_medname:"ਦਵਾਈ ਦਾ ਨਾਮ",lbl_time:"ਸਮਾਂ",lbl_freq:"ਕਿੰਨੀ ਵਾਰ",lbl_service:"ਸੇਵਾ",
+    auth_signup_t:"ਖਾਤਾ ਬਣਾਓ",auth_signup_s:"ਆਪਣੇ ਪਰਿਵਾਰ ਦੀ ਸਿਹਤ ਯਾਤਰਾ ਸ਼ੁਰੂ ਕਰੋ",auth_login_t:"ਫਿਰ ਜੀ ਆਇਆਂ ਨੂੰ",auth_login_s:"ਆਪਣੇ ਖਾਤੇ ਵਿੱਚ ਲੌਗਇਨ ਕਰੋ",
+    auth_signup_b:"ਖਾਤਾ ਬਣਾਓ",auth_login_b:"ਲੌਗਇਨ",have_acc:"ਪਹਿਲਾਂ ਤੋਂ ਖਾਤਾ ਹੈ?",login_link:"ਲੌਗਇਨ",new_here:"ਨਵੇਂ ਹੋ?",signup_link:"ਖਾਤਾ ਬਣਾਓ",
+    tab_home:"ਹੋਮ",tab_family:"ਪਰਿਵਾਰ",tab_records:"ਰਿਕਾਰਡ",tab_meds:"ਰਿਮਾਈਂਡਰ",tab_care:"ਹੋਮ ਕੇਅਰ",tab_settings:"ਆਵਾਜ਼",logout:"ਲੌਗਆਊਟ",
+    home_sub:"ਅੱਜ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਦੀ ਸਿਹਤ ਦਾ ਹਾਲ।",test_voice:"ਆਵਾਜ਼ ਟੈਸਟ ਕਰੋ",st_members:"ਪਰਿਵਾਰ ਮੈਂਬਰ",st_records:"ਹੈਲਥ ਰਿਕਾਰਡ",st_meds:"ਚਾਲੂ ਦਵਾਈਆਂ",st_bookings:"ਕੇਅਰ ਬੁਕਿੰਗ",
+    hc_hello:"ਸਤ ਸ੍ਰੀ ਅਕਾਲ",hc_tagline:"ਪਰਿਵਾਰ ਦੀ ਸਿਹਤ ਦਾ ਸਭ ਕੁਝ, ਇੱਕੋ ਥਾਂ।",hc_book:"ਹੋਮ ਕੇਅਰ ਬੁੱਕ ਕਰੋ",trust_v1:"ਵੈਰੀਫਾਈਡ ਨਰਸਾਂ",trust_v2:"100% ਪ੍ਰਾਈਵੇਟ",trust_v3:"ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਵਿੱਚ",quick_add_med:"ਰਿਮਾਈਂਡਰ ਜੋੜੋ",quick_add_rec:"ਰਿਕਾਰਡ ਜੋੜੋ",
+    due_title:"ਅੱਜ ਦੀਆਂ ਦਵਾਈਆਂ (ਬਾਕੀ)",up_title:"ਆਉਣ ਵਾਲੀਆਂ ਬੁਕਿੰਗਾਂ",no_due:"ਸਾਰੀਆਂ ਦਵਾਈਆਂ ਲੈ ਲਈਆਂ ✅",no_booking:"ਕੋਈ ਬੁਕਿੰਗ ਨਹੀਂ। ਹੋਮ ਕੇਅਰ ਟੈਬ ਤੋਂ ਬੁੱਕ ਕਰੋ।",
+    family_title:"ਪਰਿਵਾਰ ਮੈਂਬਰ",add_member:"ਮੈਂਬਰ ਜੋੜੋ",save:"ਸੇਵ ਕਰੋ",update:"ਅਪਡੇਟ ਕਰੋ",edit:"ਐਡਿਟ",cancel:"ਰੱਦ ਕਰੋ",no_member:"ਕੋਈ ਮੈਂਬਰ ਨਹੀਂ। ਉੱਪਰੋਂ ਜੋੜੋ।",confirm_del_member:"ਇਸ ਮੈਂਬਰ ਨੂੰ ਹਟਾਉਣਾ ਹੈ? ਇਨ੍ਹਾਂ ਦੇ ਰਿਕਾਰਡ ਤੇ ਰਿਮਾਈਂਡਰ ਵੀ ਹਟ ਜਾਣਗੇ।",msg_member_upd:"ਮੈਂਬਰ ਅਪਡੇਟ ਹੋਇਆ ✅",
+    records_title:"ਹੈਲਥ ਰਿਕਾਰਡ",add_record:"ਰਿਕਾਰਡ ਜੋੜੋ",search_ph:"ਨਾਮ, ਡਾਕਟਰ, ਨੋਟ ਨਾਲ ਖੋਜੋ…",filter_all:"ਸਾਰੇ",rt_presc:"ਪਰਚੀ",rt_lab:"ਲੈਬ ਰਿਪੋਰਟ",rt_visit:"ਡਾਕਟਰ ਵਿਜ਼ਿਟ",
+    no_record:"ਕੋਈ ਰਿਕਾਰਡ ਨਹੀਂ। ਜੋੜੋ ਜਾਂ ਅਪਲੋਡ ਕਰੋ।",file_hint:"📎 ਫ਼ੋਟੋ ਜਾਂ PDF ਲਗਾਉਣ ਲਈ ਕਲਿੱਕ ਕਰੋ",
+    meds_title:"ਦਵਾਈ ਰਿਮਾਈਂਡਰ",add_med:"ਦਵਾਈ ਜੋੜੋ",no_med:"ਕੋਈ ਦਵਾਈ ਨਹੀਂ। ਰਿਮਾਈਂਡਰ ਜੋੜੋ।",meds_hint:"ਸਮਾਂ ਆਉਣ 'ਤੇ ਐਪ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਬੋਲੇਗੀ ਤੇ ਅਲਾਰਮ ਦਿਖਾਏਗੀ। ਆਵਾਜ਼ ਟੈਬ ਤੋਂ ਆਨ/ਆਫ ਕਰੋ।",
+    care_title:"ਹੋਮ ਕੇਅਰ ਬੁੱਕ ਕਰੋ",confirm_booking:"ਬੁਕਿੰਗ ਪੱਕੀ ਕਰੋ",your_bookings:"ਤੁਹਾਡੀਆਂ ਬੁਕਿੰਗਾਂ",no_bkg:"ਅਜੇ ਕੋਈ ਬੁਕਿੰਗ ਨਹੀਂ।",
+    voice_title:"ਆਵਾਜ਼ ਤੇ ਰਿਮਾਈਂਡਰ ਸੈਟਿੰਗ",voice_on:"ਆਵਾਜ਼ ਰਿਮਾਈਂਡਰ",voice_on_d:"ਦਵਾਈ ਦੇ ਸਮੇਂ ਰਿਮਾਈਂਡਰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਬੋਲੋ।",
+    voice_pick:"ਆਵਾਜ਼ ਚੁਣੋ",voice_pick_d:"ਆਵਾਜ਼ ਚੁਣੋ (ਪੁਰਸ਼/ਔਰਤ, ਭਾਸ਼ਾ)।",voice_msg:"ਰਿਮਾਈਂਡਰ ਸੁਨੇਹਾ",voice_msg_d:"ਐਪ ਨੂੰ ਕੀ ਬੋਲਣਾ ਚਾਹੀਦਾ ਹੈ।",
+    voice_speed:"ਬੋਲਣ ਦੀ ਗਤੀ",voice_speed_d:"ਹੌਲੀ ਆਵਾਜ਼ ਬਜ਼ੁਰਗਾਂ ਲਈ ਸੌਖੀ ਹੈ।",
+    alarm_title:"ਦਵਾਈ ਦਾ ਸਮਾਂ!",alarm_taken:"✓ ਲੈ ਲਈ",alarm_snooze:"⏰ 5 ਮਿੰਟ ਬਾਅਦ",alarm_silence:"ਆਵਾਜ਼ ਬੰਦ ਕਰੋ",alarm_ringing:"ਜਦ ਤੱਕ 'ਲੈ ਲਈ' ਨਹੀਂ ਦਬਾਓਗੇ, ਰਿਮਾਈਂਡਰ ਵੱਜਦਾ ਰਹੇਗਾ।",
+    voice_vibrate:"ਵਾਈਬ੍ਰੇਸ਼ਨ",voice_vibrate_d:"ਦਵਾਈ ਦੇ ਸਮੇਂ ਫ਼ੋਨ ਵਾਈਬ੍ਰੇਟ ਵੀ ਹੋਵੇਗਾ, ਸਾਈਲੈਂਟ 'ਤੇ ਵੀ।",
+    vlang_hi:"ਹਿੰਦੀ",vlang_en:"ਇੰਡੀਅਨ ਇੰਗਲਿਸ਼",vlang_pa:"ਪੰਜਾਬੀ",vg_male:"ਪੁਰਸ਼",vg_female:"ਔਰਤ",voice_device:"ਡਿਵਾਈਸ ਦੀ ਡਿਫਾਲਟ ਆਵਾਜ਼",
+    hcard_section:"ਐਮਰਜੈਂਸੀ ਸਿਹਤ ਜਾਣਕਾਰੀ",lbl_blood:"ਬਲੱਡ ਗਰੁੱਪ",lbl_emergency:"ਐਮਰਜੈਂਸੀ ਸੰਪਰਕ",lbl_allergies:"ਐਲਰਜੀ",lbl_conditions:"ਬਿਮਾਰੀਆਂ",ph_allergies:"ਜਿਵੇਂ ਪੈਨਿਸਿਲਿਨ, ਧੂੜ",ph_conditions:"ਜਿਵੇਂ ਸ਼ੂਗਰ, BP",
+    hcard_btn:"ਸਿਹਤ ਕਾਰਡ",hcard_title:"ਐਮਰਜੈਂਸੀ ਸਿਹਤ ਕਾਰਡ",hcard_current_meds:"ਚਾਲੂ ਦਵਾਈਆਂ",hcard_foot:"ਸਿਹਤ ਸਾਥ ਵੈਰੀਫਾਈਡ",hc_yrs:"ਸਾਲ",hcard_share:"ਡਾਕਟਰ ਨੂੰ ਭੇਜੋ",hcard_share_title:"ਐਮਰਜੈਂਸੀ ਸਿਹਤ ਕਾਰਡ",hcard_copied:"ਕਾਰਡ ਕਾਪੀ ਹੋਇਆ 📋",
+    msg_fill:"ਈਮੇਲ ਤੇ ਪਾਸਵਰਡ ਭਰੋ",msg_name:"ਆਪਣਾ ਨਾਮ ਭਰੋ",msg_welcome:"ਜੀ ਆਇਆਂ ਨੂੰ",msg_logout:"ਲੌਗਆਊਟ ਹੋ ਗਿਆ",msg_member_add:"ਜੁੜ ਗਏ",msg_member_del:"ਮੈਂਬਰ ਹਟਾਇਆ",msg_need_member:"ਪਹਿਲਾਂ ਇੱਕ ਮੈਂਬਰ ਜੋੜੋ",msg_need_date:"ਤਾਰੀਖ਼ ਚੁਣੋ",msg_rec_saved:"ਰਿਕਾਰਡ ਸੇਵ ਹੋਇਆ",msg_rec_del:"ਰਿਕਾਰਡ ਹਟਾਇਆ",msg_need_med:"ਦਵਾਈ ਦਾ ਨਾਮ ਤੇ ਸਮਾਂ ਭਰੋ",msg_rem_set:"ਰਿਮਾਈਂਡਰ ਸੈੱਟ ਹੋਇਆ ⏰",msg_med_del:"ਦਵਾਈ ਹਟਾਈ",msg_taken:"ਲੈ ਲਈ ਮਾਰਕ ਕੀਤਾ ✅",msg_pending:"ਵਾਪਸ ਬਾਕੀ",msg_booked:"ਬੁਕਿੰਗ ਪੱਕੀ! ✅",msg_bkg_cancel:"ਬੁਕਿੰਗ ਰੱਦ",msg_snoozed:"5 ਮਿੰਟ ਲਈ ਟਾਲਿਆ",
+    default_voice_msg:"ਦਵਾਈ ਲੈਣ ਦਾ ਸਮਾਂ ਹੋ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਹੁਣ ਦਵਾਈ ਲਓ।",
+    freq1:"ਦਿਨ ਵਿੱਚ ਇੱਕ ਵਾਰ",freq2:"ਦਿਨ ਵਿੱਚ ਦੋ ਵਾਰ",freq3:"ਦਿਨ ਵਿੱਚ ਤਿੰਨ ਵਾਰ",freq4:"ਹਫ਼ਤੇ ਵਿੱਚ ਇੱਕ ਵਾਰ",
+    rel_self:"ਖ਼ੁਦ",rel_father:"ਪਿਤਾ",rel_mother:"ਮਾਂ",rel_spouse:"ਪਤੀ/ਪਤਨੀ",rel_son:"ਪੁੱਤਰ",rel_daughter:"ਧੀ",rel_gpa:"ਦਾਦਾ",rel_gma:"ਦਾਦੀ",rel_other:"ਹੋਰ",
+    rt_xray:"X-Ray/ਸਕੈਨ",rt_vac:"ਟੀਕਾਕਰਨ",rt_other:"ਹੋਰ"
+  }
+};
+let lang = 'hi';
+const t = k => (I18N[lang] && I18N[lang][k]) || (I18N.en[k] || k);
+
+function applyLang(){
+  document.body.setAttribute('lang-active', lang);
+  document.documentElement.lang = ({hi:'hi',pa:'pa',en:'en',hg:'en'})[lang]||'en';
+  document.querySelectorAll('[data-i]').forEach(el=>{ el.innerHTML = t(el.getAttribute('data-i')); });
+  document.querySelectorAll('[data-ph]').forEach(el=>{ el.placeholder = t(el.getAttribute('data-ph')); });
+  document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('on', b.dataset.lang===lang));
+  const dd=document.getElementById('appLangDD'); if(dd) dd.value=lang;
+  // rebuild dropdowns that hold translated options
+  buildStaticSelects();
+  renderAuth();
+  loadVoices();                 // refresh voice labels & pick best voice for this language
+  if(state.user){ refreshAll(); updateHomeHero(); }
+}
+function setLang(l){ lang=l; applyLang(); }
+
+/* ============ STATE ============ */
+let state = { user:null, members:[], records:[], meds:[], bookings:[] };
+let settings = { sound:true, voiceURI:'', rate:1, msg:'', vibrate:true };
+let recFilter='all', authMode='signup', pendingFile=null, idc=1;
+const uid = ()=> 'id'+(idc++);
+
+/* ============ UI BASICS ============ */
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled', window.scrollY>30));
+function toggleMenu(){ document.getElementById('mobileMenu').classList.toggle('open'); }
+function toggleFaq(el){ el.parentElement.classList.toggle('open'); }
+function goto(id){ document.getElementById(id).scrollIntoView(); }
+function scrollTop(){ window.scrollTo({top:0,behavior:'smooth'}); }
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ============ STATIC SELECTS (translated) ============ */
+function buildStaticSelects(){
+  const rels=['rel_self','rel_father','rel_mother','rel_spouse','rel_son','rel_daughter','rel_gpa','rel_gma','rel_other'];
+  const fmRel=document.getElementById('fmRel');
+  if(fmRel){ const cur=fmRel.value; fmRel.innerHTML='<option value="">—</option>'+rels.map(r=>`<option value="${t(r)}">${t(r)}</option>`).join(''); fmRel.value=cur; }
+  const types=['rt_presc','rt_lab','rt_visit','rt_xray','rt_vac','rt_other'];
+  const rcType=document.getElementById('rcType');
+  if(rcType){ const cur=rcType.value; rcType.innerHTML=types.map(r=>`<option value="${t(r)}">${t(r)}</option>`).join(''); if(cur)rcType.value=cur; }
+  const freqs=['freq1','freq2','freq3','freq4'];
+  const mdFreq=document.getElementById('mdFreq');
+  if(mdFreq){ const cur=mdFreq.value; mdFreq.innerHTML=freqs.map(r=>`<option value="${t(r)}">${t(r)}</option>`).join(''); if(cur)mdFreq.value=cur; }
+  const crService=document.getElementById('crService');
+  if(crService){ const cur=crService.selectedIndex; crService.innerHTML=
+    `<option data-p="499">👩‍⚕️ ${t('svc1_t')} — ₹499</option><option data-p="599">🦵 ${t('svc2_t')} — ₹599</option><option data-p="799">👵 ${t('svc3_t')} — ₹799</option><option data-p="199">🧪 ${t('svc4_t')} — ₹199</option>`;
+    if(cur>=0)crService.selectedIndex=cur; }
+}
+
+/* ============ AUTH ============ */
+function openAuth(m){ authMode=m; renderAuth(); document.getElementById('authOverlay').classList.add('show'); }
+function closeAuth(){ document.getElementById('authOverlay').classList.remove('show'); }
+function switchAuth(){ authMode = authMode==='signup'?'login':'signup'; renderAuth(); }
+function renderAuth(){
+  const s=authMode==='signup';
+  const el=id=>document.getElementById(id);
+  if(!el('authTitle'))return;
+  el('authTitle').textContent = s?t('auth_signup_t'):t('auth_login_t');
+  el('authSub').textContent = s?t('auth_signup_s'):t('auth_login_s');
+  el('nameField').style.display = s?'block':'none';
+  el('authBtn').textContent = s?t('auth_signup_b'):t('auth_login_b');
+  el('switchLine').innerHTML = s
+    ? `${t('have_acc')} <a onclick="switchAuth()">${t('login_link')}</a>`
+    : `${t('new_here')} <a onclick="switchAuth()">${t('signup_link')}</a>`;
+}
+function doAuth(){
+  const name=document.getElementById('inName').value.trim();
+  const email=document.getElementById('inEmail').value.trim();
+  const pass=document.getElementById('inPass').value.trim();
+  if(!email||!pass){ toast(t('msg_fill'),'warn'); return; }
+  if(authMode==='signup'&&!name){ toast(t('msg_name'),'warn'); return; }
+  state.user={ name: name||email.split('@')[0], email };
+  closeAuth(); enterApp();
+  toast(t('msg_welcome')+', '+state.user.name+'! 🎉','ok');
+}
+function enterApp(){
+  document.getElementById('site').style.display='none';
+  document.getElementById('app').classList.add('show');
+  window.scrollTo(0,0);
+  if(state.members.length===0) state.members.push({id:uid(),name:state.user.name,rel:t('rel_self'),age:''});
+  loadVoices();
+  refreshAll();
+  updateHomeHero();
+}
+function updateHomeHero(){
+  if(!state.user) return;
+  const g=document.getElementById('greetName');
+  if(g) g.textContent = t('hc_hello')+', '+state.user.name+' 👋';
+  const d=document.getElementById('hhDate');
+  if(d){
+    const localeMap={en:'en-IN',hi:'hi-IN',pa:'pa-IN',hg:'en-IN'};
+    try{ d.textContent=new Date().toLocaleDateString(localeMap[lang]||'en-IN',{weekday:'long',day:'numeric',month:'long'}); }
+    catch(e){ d.textContent=new Date().toDateString(); }
+  }
+}
+function goSite(){ document.getElementById('app').classList.remove('show'); document.getElementById('site').style.display='block'; window.scrollTo(0,0); }
+function logout(){ state={user:null,members:[],records:[],meds:[],bookings:[]}; goSite(); toast(t('msg_logout'),'ok'); }
+
+/* ============ TABS ============ */
+function showTab(name,btn){
+  document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('active'));
+  document.getElementById('tab-'+name).classList.add('active');
+  // sync top tabs
+  document.querySelectorAll('.app-tab').forEach(x=>x.classList.toggle('active',x.dataset.tab===name));
+  // sync bottom tabs
+  document.querySelectorAll('.mob-tab').forEach(x=>x.classList.toggle('active',x.dataset.tab===name));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function mobGo(name){ showTab(name); }
+function toggleForm(id){ document.getElementById(id).classList.toggle('show'); }
+
+/* ============ MEMBER SELECTS ============ */
+function fillMemberSelects(){
+  const opts=state.members.map(m=>`<option value="${m.id}">${m.name} (${m.rel})</option>`).join('');
+  ['rcMember','mdMember','crMember'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=opts||`<option value="">${t('no_member')}</option>`;});
+}
+
+/* ============ FAMILY ============ */
+let editingMemberId=null;
+function addMember(){
+  const name=document.getElementById('fmName').value.trim();
+  const rel=document.getElementById('fmRel').value;
+  const age=document.getElementById('fmAge').value;
+  const blood=document.getElementById('fmBlood').value;
+  const emergency=document.getElementById('fmEmergency').value.trim();
+  const allergies=document.getElementById('fmAllergies').value.trim();
+  const conditions=document.getElementById('fmConditions').value.trim();
+  if(!name||!rel){ toast(t('msg_need_member'),'warn'); return; }
+  if(editingMemberId){
+    const m=state.members.find(x=>x.id===editingMemberId);
+    if(m){ m.name=name; m.rel=rel; m.age=age; m.blood=blood; m.emergency=emergency; m.allergies=allergies; m.conditions=conditions; }
+    toast(t('msg_member_upd'),'ok');
+  } else {
+    state.members.push({id:uid(),name,rel,age,blood,emergency,allergies,conditions});
+    toast(name+' '+t('msg_member_add'),'ok');
+  }
+  resetMemberForm();
+  document.getElementById('familyForm').classList.remove('show');
+  refreshAll();
+}
+function resetMemberForm(){
+  editingMemberId=null;
+  ['fmName','fmRel','fmAge','fmBlood','fmEmergency','fmAllergies','fmConditions'].forEach(id=>{const e=document.getElementById(id);if(e)e.value='';});
+  document.getElementById('fmSaveBtn').textContent=t('save');
+  const c=document.getElementById('fmCancelBtn'); if(c) c.style.display='none';
+}
+function editMember(id){
+  const m=state.members.find(x=>x.id===id); if(!m) return;
+  editingMemberId=id;
+  document.getElementById('fmName').value=m.name;
+  document.getElementById('fmRel').value=m.rel;
+  document.getElementById('fmAge').value=m.age||'';
+  document.getElementById('fmBlood').value=m.blood||'';
+  document.getElementById('fmEmergency').value=m.emergency||'';
+  document.getElementById('fmAllergies').value=m.allergies||'';
+  document.getElementById('fmConditions').value=m.conditions||'';
+  document.getElementById('fmSaveBtn').textContent=t('update');
+  const c=document.getElementById('fmCancelBtn'); if(c) c.style.display='inline-flex';
+  document.getElementById('familyForm').classList.add('show');
+  document.getElementById('familyForm').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function cancelMemberEdit(){ resetMemberForm(); document.getElementById('familyForm').classList.remove('show'); }
+function openMemberForm(){
+  const f=document.getElementById('familyForm');
+  if(f.classList.contains('show') && !editingMemberId){ f.classList.remove('show'); return; }
+  resetMemberForm(); f.classList.add('show');
+}
+function delMember(id){
+  if(!confirm(t('confirm_del_member'))) return;
+  state.members=state.members.filter(m=>m.id!==id);
+  state.records=state.records.filter(r=>r.member!==id);
+  state.meds=state.meds.filter(m=>m.member!==id);
+  if(editingMemberId===id) resetMemberForm();
+  toast(t('msg_member_del'),'ok'); refreshAll();
+}
+function renderFamily(){
+  const el=document.getElementById('familyList');
+  if(!state.members.length){ el.innerHTML=`<div class="empty"><span class="big">👨‍👩‍👧</span>${t('no_member')}</div>`; return; }
+  el.innerHTML=state.members.map(m=>{
+    const meds=state.meds.filter(x=>x.member===m.id).length;
+    const badge=m.blood?`<span class="blood-badge">🩸 ${m.blood}</span>`:'';
+    return `<div class="litem"><div class="ic">${m.rel===t('rel_self')?'🙋':'👤'}</div>
+      <div class="info"><b>${m.name} ${badge}</b><small>${m.rel}${m.age?' · '+m.age:''}${meds?' · 💊 '+meds:''}</small></div>
+      <div class="act">
+        <button class="mini-btn card-btn" onclick="showHealthCard('${m.id}')">🆔 <span>${t('hcard_btn')}</span></button>
+        <button class="mini-btn" onclick="editMember('${m.id}')">✏️</button>
+        <button class="mini-btn danger" onclick="delMember('${m.id}')">✕</button>
+      </div></div>`;
+  }).join('');
+}
+function showHealthCard(id){
+  const m=state.members.find(x=>x.id===id); if(!m) return;
+  const meds=state.meds.filter(x=>x.member===id);
+  document.getElementById('hcName').textContent=m.name;
+  document.getElementById('hcRel').textContent=m.rel+(m.age?' · '+m.age+' '+t('hc_yrs'):'');
+  document.getElementById('hcBlood').textContent=m.blood||'—';
+  document.getElementById('hcAllergies').textContent=m.allergies||'—';
+  document.getElementById('hcConditions').textContent=m.conditions||'—';
+  document.getElementById('hcEmergency').textContent=m.emergency||'—';
+  const medBox=document.getElementById('hcMeds');
+  medBox.innerHTML=meds.length?meds.map(x=>`<div class="hc-med">💊 ${x.name} <span>· ${x.time} · ${x.freq}</span></div>`).join(''):`<div class="hc-med dim">—</div>`;
+  document.getElementById('hcDate2').textContent=new Date().toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+  document.getElementById('healthCardOverlay').classList.add('show');
+}
+function closeHealthCard(){ document.getElementById('healthCardOverlay').classList.remove('show'); }
+function shareHealthCard(){
+  const name=document.getElementById('hcName').textContent;
+  const txt=`${t('hcard_share_title')} — ${name}\n`+
+    `🩸 ${t('lbl_blood')}: ${document.getElementById('hcBlood').textContent}\n`+
+    `⚠️ ${t('lbl_allergies')}: ${document.getElementById('hcAllergies').textContent}\n`+
+    `🏥 ${t('lbl_conditions')}: ${document.getElementById('hcConditions').textContent}\n`+
+    `📞 ${t('lbl_emergency')}: ${document.getElementById('hcEmergency').textContent}`;
+  if(navigator.share){ navigator.share({title:t('hcard_share_title'),text:txt}).catch(()=>{}); }
+  else if(navigator.clipboard){ navigator.clipboard.writeText(txt); toast(t('hcard_copied'),'ok'); }
+  else { toast(t('hcard_copied'),'ok'); }
+}
+const mName=id=>{const m=state.members.find(x=>x.id===id);return m?m.name:'—';};
+
+/* ============ RECORDS (PRO) ============ */
+function onFilePick(){
+  const f=document.getElementById('rcFile').files[0];
+  const box=document.getElementById('rcFileBox');
+  if(f){ pendingFile={name:f.name,isImg:f.type.startsWith('image/'),url:URL.createObjectURL(f)}; box.classList.add('has'); box.textContent='📎 '+f.name; }
+  else { pendingFile=null; box.classList.remove('has'); box.textContent=t('file_hint'); }
+}
+function addRecord(){
+  const member=document.getElementById('rcMember').value;
+  const doctor=document.getElementById('rcDoctor').value.trim();
+  const type=document.getElementById('rcType').value;
+  const date=document.getElementById('rcDate').value;
+  const note=document.getElementById('rcNote').value.trim();
+  if(!member){ toast(t('msg_need_member'),'warn'); return; }
+  if(!date){ toast(t('msg_need_date'),'warn'); return; }
+  state.records.push({id:uid(),member,doctor,type,date,note,file:pendingFile});
+  document.getElementById('rcNote').value='';document.getElementById('rcDoctor').value='';document.getElementById('rcDate').value='';
+  document.getElementById('rcFile').value='';pendingFile=null;
+  document.getElementById('rcFileBox').classList.remove('has');document.getElementById('rcFileBox').textContent=t('file_hint');
+  toggleForm('recordForm'); toast(t('msg_rec_saved'),'ok'); refreshAll();
+}
+function delRecord(id){ state.records=state.records.filter(r=>r.id!==id); toast(t('msg_rec_del'),'ok'); refreshAll(); }
+function setRecFilter(f,el){ recFilter=f; document.querySelectorAll('#tab-records .chip').forEach(c=>c.classList.remove('on')); el.classList.add('on'); renderRecords(); }
+function viewFile(id){ const r=state.records.find(x=>x.id===id); if(r&&r.file){ window.open(r.file.url,'_blank'); } }
+function renderRecords(){
+  const el=document.getElementById('recordList');
+  const q=(document.getElementById('recSearch')?.value||'').toLowerCase();
+  const icons={};
+  icons[t('rt_presc')]='📝';icons[t('rt_lab')]='🧪';icons[t('rt_visit')]='🩺';icons[t('rt_xray')]='🩻';icons[t('rt_vac')]='💉';icons[t('rt_other')]='📄';
+  let list=state.records.slice().reverse();
+  if(recFilter!=='all') list=list.filter(r=>r.type===t(recFilter==='Prescription'?'rt_presc':recFilter==='Lab Report'?'rt_lab':recFilter==='Doctor Visit'?'rt_visit':'rt_other')||r._key===recFilter);
+  if(recFilter!=='all') list=state.records.slice().reverse().filter(r=>r._key===recFilter);
+  if(q) list=list.filter(r=>(mName(r.member)+' '+(r.doctor||'')+' '+(r.note||'')+' '+r.type).toLowerCase().includes(q));
+  if(!list.length){ el.innerHTML=`<div class="empty"><span class="big">📁</span>${t('no_record')}</div>`; return; }
+  el.innerHTML=list.map(r=>`
+    <div class="rec-card">
+      <div class="rec-thumb">${r.file&&r.file.isImg?`<img src="${r.file.url}" style="width:100%;height:100%;object-fit:cover;border-radius:11px">`:(icons[r.type]||'📄')}</div>
+      <div class="rec-main">
+        <div class="rt"><b>${mName(r.member)}</b><span class="rec-type">${r.type}</span></div>
+        <div class="rm">📅 ${r.date}${r.doctor?' · 🩺 '+r.doctor:''}</div>
+        ${r.note?`<div class="rec-note">${r.note}</div>`:''}
+        ${r.file?`<span class="rec-file" onclick="viewFile('${r.id}')">📎 ${r.file.name}</span>`:''}
+      </div>
+      <div class="act"><button class="mini-btn danger" onclick="delRecord('${r.id}')">✕</button></div>
+    </div>`).join('');
+}
+
+/* ============ MEDS + VOICE ============ */
+function addMed(){
+  const member=document.getElementById('mdMember').value;
+  const name=document.getElementById('mdName').value.trim();
+  const time=document.getElementById('mdTime').value;
+  const freq=document.getElementById('mdFreq').value;
+  if(!member){ toast(t('msg_need_member'),'warn'); return; }
+  if(!name||!time){ toast(t('msg_need_med'),'warn'); return; }
+  state.meds.push({id:uid(),member,name,time,freq,taken:false,firedToday:false});
+  document.getElementById('mdName').value='';document.getElementById('mdTime').value='';
+  toggleForm('medForm'); toast(t('msg_rem_set'),'ok'); refreshAll();
+}
+function delMed(id){ state.meds=state.meds.filter(m=>m.id!==id); toast(t('msg_med_del'),'ok'); refreshAll(); }
+function toggleTaken(id){ const m=state.meds.find(x=>x.id===id); if(m){ m.taken=!m.taken; toast(m.taken?t('msg_taken'):t('msg_pending'),'ok'); refreshAll(); } }
+function renderMeds(){
+  const el=document.getElementById('medList');
+  if(!state.meds.length){ el.innerHTML=`<div class="empty"><span class="big">🔔</span>${t('no_med')}</div>`; return; }
+  el.innerHTML=state.meds.map(m=>`<div class="litem"><div class="ic">💊</div><div class="info"><b>${m.name} — ${mName(m.member)}</b><small>⏰ ${m.time} · ${m.freq}</small></div>
+    <div class="act">${m.taken?`<span class="badge-ok">${t('alarm_taken')}</span>`:`<span class="badge-due">${t('lbl_time')}</span>`}
+    <button class="mini-btn done" onclick="speakMed('${m.id}')">🔊</button>
+    <button class="mini-btn ${m.taken?'':'done'}" onclick="toggleTaken('${m.id}')">${m.taken?'↺':'✓'}</button>
+    <button class="mini-btn danger" onclick="delMed('${m.id}')">✕</button></div></div>`).join('');
+}
+
+/* ---- Web Speech (India-only voices) ---- */
+let voices=[], indiaVoices=[];
+function friendlyVoiceName(v){
+  const female=/female|woman|f\b|aditi|raveena|kajal|swara|neerja|priya|isha|veena|heera/i.test(v.name);
+  const male=/male|man|m\b|hemant|ravi|prabhat|madhur|gagan/i.test(v.name);
+  const langName = /pa-IN/i.test(v.lang)?t('vlang_pa') : /hi-IN/i.test(v.lang)?t('vlang_hi') : t('vlang_en');
+  const gender = female?('👩 '+t('vg_female')) : male?('👨 '+t('vg_male')) : '🔊';
+  return `${gender} · ${langName}`;
+}
+function loadVoices(){
+  if(!('speechSynthesis' in window))return;
+  voices=speechSynthesis.getVoices();
+  // ONLY Indian voices — Hindi, Indian-English, Punjabi
+  indiaVoices=voices.filter(v=>/(^|[-_])(hi|pa)([-_]IN)?$/i.test(v.lang)||/-IN$/i.test(v.lang)||/india|hindi|punjabi/i.test(v.name));
+  if(!indiaVoices.length){
+    // fallback: keep generic en if device has no Indian pack, but still works via lang hint
+    indiaVoices=voices.filter(v=>/^en/i.test(v.lang)).slice(0,3);
+  }
+  const sel=document.getElementById('voiceSelect');
+  if(sel){
+    if(indiaVoices.length){
+      sel.innerHTML=indiaVoices.map(v=>`<option value="${v.voiceURI}">${friendlyVoiceName(v)}</option>`).join('');
+      // prefer a voice matching the current app language
+      const want = ({hi:/hi-IN/i, pa:/pa-IN/i, en:/en-IN/i, hg:/en-IN/i})[lang] || /hi-IN/i;
+      const pref=indiaVoices.find(v=>want.test(v.lang)) || indiaVoices.find(v=>/hi-IN/i.test(v.lang)) || indiaVoices[0];
+      if(!settings.voiceURI||!indiaVoices.some(v=>v.voiceURI===settings.voiceURI)){ settings.voiceURI=pref.voiceURI; }
+      sel.value=settings.voiceURI;
+    } else {
+      sel.innerHTML=`<option value="">${t('voice_device')}</option>`;
+    }
+  }
+}
+if('speechSynthesis' in window){ speechSynthesis.onvoiceschanged=loadVoices; }
+function saveSettings(){
+  settings.sound=document.getElementById('setSound').checked;
+  settings.voiceURI=document.getElementById('voiceSelect').value;
+  settings.rate=parseFloat(document.getElementById('voiceRate').value);
+  settings.msg=document.getElementById('voiceMsg').value;
+  const vb=document.getElementById('setVibrate'); if(vb) settings.vibrate=vb.checked;
+}
+let speakTimer=null, speakLooping=false;
+function stopSpeak(){
+  speakLooping=false;
+  if(speakTimer){ clearTimeout(speakTimer); speakTimer=null; }
+  if('speechSynthesis' in window) speechSynthesis.cancel();
+}
+// loop=true  -> keeps repeating forever until stopSpeak() is called (used by the alarm)
+// loop=false -> speaks ONCE (used by Test voice / play buttons)
+function speak(text,loop){
+  if(!settings.sound || !('speechSynthesis' in window))return;
+  stopSpeak();
+  speakLooping=!!loop;
+  const sayOnce=()=>{
+    const u=new SpeechSynthesisUtterance(text);
+    const v=voices.find(x=>x.voiceURI===settings.voiceURI);
+    if(v){ u.voice=v; u.lang=v.lang; } else { u.lang=langToBCP(lang); }
+    u.rate=settings.rate||1;
+    u.onend=()=>{
+      if(speakLooping){ speakTimer=setTimeout(sayOnce,2500); }  // pause then repeat
+      else { speakTimer=null; }
+    };
+    speechSynthesis.speak(u);
+  };
+  sayOnce();
+}
+function langToBCP(l){ return ({hi:'hi-IN',pa:'pa-IN',en:'en-IN',hg:'en-IN'})[l]||'en-IN'; }
+function voiceText(){ return (document.getElementById('voiceMsg')?.value || settings.msg || t('default_voice_msg')); }
+function testVoice(){ speak(voiceText(),false); toast('🔊 '+t('test_voice'),'ok'); }
+function speakMed(id){ const m=state.meds.find(x=>x.id===id); if(m){ speak(m.name+'. '+voiceText(),false); } }
+
+/* ---- Vibration (mobile) ---- */
+let vibrateTimer=null;
+function startVibrate(){
+  stopVibrate();
+  if(settings.vibrate===false)return;
+  if(!('vibrate' in navigator))return;
+  const buzz=()=>{ navigator.vibrate([600,300,600,300,600]); };
+  buzz();
+  vibrateTimer=setInterval(buzz,3000);   // keep buzzing while alarm is on
+}
+function stopVibrate(){
+  if(vibrateTimer){ clearInterval(vibrateTimer); vibrateTimer=null; }
+  if('vibrate' in navigator) navigator.vibrate(0);
+}
+
+/* ---- Alarm engine ---- */
+let alarmMed=null;
+function triggerAlarm(m){
+  alarmMed=m;
+  document.getElementById('alarmMed').textContent=m.name+' — '+mName(m.member);
+  document.getElementById('alarmFor').textContent=m.time+' · '+m.freq;
+  document.getElementById('alarmOverlay').classList.add('show');
+  startVibrate();                              // phone buzzes
+  speak(m.name+'. '+voiceText(), true);        // KEEPS repeating until taken / stopped
+}
+function alarmTaken(){ if(alarmMed){ alarmMed.taken=true; } closeAlarm(); refreshAll(); toast(t('msg_taken'),'ok'); }
+function alarmSnooze(){
+  const m=alarmMed;
+  closeAlarm();
+  if(m){ m.firedToday=false; setTimeout(()=>{ if(!m.taken) triggerAlarm(m); },5*60*1000); }
+  toast(t('msg_snoozed'),'ok');
+}
+function silenceAlarm(){ stopSpeak(); stopVibrate(); }   // stop sound+buzz but keep popup open
+function closeAlarm(){ document.getElementById('alarmOverlay').classList.remove('show'); stopSpeak(); stopVibrate(); alarmMed=null; }
+// check every 20s if a med time matches now
+setInterval(()=>{
+  if(!state.user)return;
+  if(alarmMed)return;   // don't stack alarms
+  const now=new Date(); const hhmm=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');
+  state.meds.forEach(m=>{ if(!m.taken && !m.firedToday && m.time===hhmm){ m.firedToday=true; triggerAlarm(m); } });
+},20000);
+
+/* ============ CARE ============ */
+function bookCare(){
+  const sel=document.getElementById('crService');
+  const service=sel.value, price=sel.options[sel.selectedIndex].dataset.p;
+  const member=document.getElementById('crMember').value, date=document.getElementById('crDate').value;
+  if(!member){ toast(t('msg_need_member'),'warn'); return; }
+  if(!date){ toast(t('msg_need_date'),'warn'); return; }
+  state.bookings.push({id:uid(),service,price,member,date,commission:Math.round(price*0.15)});
+  document.getElementById('crDate').value='';
+  toast(t('msg_booked'),'ok'); refreshAll();
+}
+function cancelBooking(id){ state.bookings=state.bookings.filter(b=>b.id!==id); toast(t('msg_bkg_cancel'),'ok'); refreshAll(); }
+function renderBookings(){
+  const el=document.getElementById('bookingList');
+  if(!state.bookings.length){ el.innerHTML=`<div class="empty"><span class="big">🏥</span>${t('no_bkg')}</div>`; return; }
+  el.innerHTML=state.bookings.slice().reverse().map(b=>`<div class="litem"><div class="ic">🏥</div><div class="info"><b>${b.service.replace(/—.*/,'').trim()} — ${mName(b.member)}</b><small>📅 ${b.date} · ₹${b.price} · fee ₹${b.commission}</small></div><div class="act"><button class="mini-btn danger" onclick="cancelBooking('${b.id}')">✕</button></div></div>`).join('');
+}
+
+/* ============ HOME ============ */
+function renderHome(){
+  document.getElementById('stMembers').textContent=state.members.length;
+  document.getElementById('stRecords').textContent=state.records.length;
+  document.getElementById('stMeds').textContent=state.meds.filter(m=>!m.taken).length;
+  document.getElementById('stBookings').textContent=state.bookings.length;
+  const due=state.meds.filter(m=>!m.taken);
+  document.getElementById('dueList').innerHTML=due.length?due.map(m=>`<div class="litem"><div class="ic">💊</div><div class="info"><b>${m.name} — ${mName(m.member)}</b><small>⏰ ${m.time} · ${m.freq}</small></div><div class="act"><button class="mini-btn done" onclick="speakMed('${m.id}')">🔊</button><button class="mini-btn done" onclick="toggleTaken('${m.id}')">✓</button></div></div>`).join(''):`<div class="empty">${t('no_due')}</div>`;
+  document.getElementById('upBookings').innerHTML=state.bookings.length?state.bookings.slice(-3).reverse().map(b=>`<div class="litem"><div class="ic">🏥</div><div class="info"><b>${b.service.replace(/—.*/,'').trim()} — ${mName(b.member)}</b><small>📅 ${b.date}</small></div></div>`).join(''):`<div class="empty">${t('no_booking')}</div>`;
+}
+
+function refreshAll(){ fillMemberSelects(); renderFamily(); renderRecords(); renderMeds(); renderBookings(); renderHome(); }
+
+/* ============ TOAST ============ */
+function toast(msg,type){
+  const w=document.getElementById('toastWrap');
+  const el=document.createElement('div'); el.className='toast '+(type||'');
+  el.innerHTML=(type==='ok'?'✅ ':type==='warn'?'⚠️ ':'')+msg;
+  w.appendChild(el);
+  setTimeout(()=>{el.style.opacity='0';el.style.transform='translateX(120%)';setTimeout(()=>el.remove(),300);},2600);
+}
+
+/* ============ INIT ============ */
+function initSettingsUI(){
+  if(!settings.msg) settings.msg=t('default_voice_msg');
+  const vm=document.getElementById('voiceMsg'); if(vm&&!vm.value) vm.value=settings.msg;
+  const vb=document.getElementById('setVibrate'); if(vb) vb.checked=settings.vibrate!==false;
+}
+applyLang();
+initSettingsUI();
+if('speechSynthesis' in window){ loadVoices(); }
+</script>
+</body>
+</html>
